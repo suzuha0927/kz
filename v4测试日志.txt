@@ -1,0 +1,751 @@
+
+
+16:50:52.021/V: 开始运行 [$cwd/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js [cache]].
+16:50:52.267/D: DEBUG 已开启，每 50 次卡帧输出一行统计
+16:52:34.822/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:34.829/D: 第1次 整轮101.9ms ｜ 点击 发起4.7 返回66.4 ｜ 请求焦点 调用4.0 UI执行16.4 完成34.1 ｜ 释放焦点 调用70.0 UI执行86.3 完成90.6 ｜ 等到点击线程结束101.4 ｜ 点击线程唤醒3.1ms
+16:52:34.831/W: 本轮未完整完成，不计入成功次数
+16:52:35.916/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:35.928/D: 第1次 整轮75.2ms ｜ 点击 发起2.6 返回20.7 ｜ 请求焦点 调用2.1 UI执行5.2 完成15.5 ｜ 释放焦点 调用40.2 UI执行55.6 完成61.1 ｜ 等到点击线程结束74.4 ｜ 点击线程唤醒1.8ms
+16:52:35.930/W: 本轮未完整完成，不计入成功次数
+16:52:36.941/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:36.954/D: 第1次 整轮65.2ms ｜ 点击 发起2.9 返回18.1 ｜ 请求焦点 调用2.2 UI执行4.2 完成16.8 ｜ 释放焦点 调用39.7 UI执行54.5 完成57.2 ｜ 等到点击线程结束60.9 ｜ 点击线程唤醒1.9ms
+16:52:36.958/W: 本轮未完整完成，不计入成功次数
+16:52:37.923/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:37.928/D: 第1次 整轮63.3ms ｜ 点击 发起3.4 返回32.5 ｜ 请求焦点 调用1.8 UI执行3.4 完成16.8 ｜ 释放焦点 调用42.4 UI执行53.5 完成56.5 ｜ 等到点击线程结束62.4 ｜ 点击线程唤醒2.5ms
+16:52:37.931/W: 本轮未完整完成，不计入成功次数
+16:52:38.858/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:38.861/D: 第1次 整轮68.7ms ｜ 点击 发起2.6 返回33.5 ｜ 请求焦点 调用1.9 UI执行3.4 完成19.6 ｜ 释放焦点 调用46.9 UI执行54.8 完成61.3 ｜ 等到点击线程结束68.0 ｜ 点击线程唤醒1.8ms
+16:52:38.863/W: 本轮未完整完成，不计入成功次数
+16:52:40.190/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:40.199/D: 第1次 整轮84.5ms ｜ 点击 发起6.9 返回28.9 ｜ 请求焦点 调用5.6 UI执行15.9 完成24.8 ｜ 释放焦点 调用50.0 UI执行71.8 完成76.5 ｜ 等到点击线程结束83.4 ｜ 点击线程唤醒5.6ms
+16:52:40.204/W: 本轮未完整完成，不计入成功次数
+16:52:41.040/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:41.055/D: 第1次 整轮87.7ms ｜ 点击 发起8.8 返回31.7 ｜ 请求焦点 调用7.9 UI执行19.3 完成29.5 ｜ 释放焦点 调用60.2 UI执行72.0 完成74.7 ｜ 等到点击线程结束86.8 ｜ 点击线程唤醒4.3ms
+16:52:41.058/W: 本轮未完整完成，不计入成功次数
+16:52:41.880/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:41.890/D: 第1次 整轮59.7ms ｜ 点击 发起2.7 返回18.9 ｜ 请求焦点 调用1.8 UI执行4.6 完成13.3 ｜ 释放焦点 调用36.8 UI执行48.5 完成50.3 ｜ 等到点击线程结束58.8 ｜ 点击线程唤醒1.8ms
+16:52:41.896/W: 本轮未完整完成，不计入成功次数
+16:52:42.806/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:42.809/D: 第1次 整轮77.8ms ｜ 点击 发起5.6 返回20.3 ｜ 请求焦点 调用2.7 UI执行5.4 完成17.7 ｜ 释放焦点 调用41.7 UI执行61.8 完成72.6 ｜ 等到点击线程结束77.2 ｜ 点击线程唤醒4.5ms
+16:52:42.814/W: 本轮未完整完成，不计入成功次数
+16:52:43.773/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:43.780/D: 第1次 整轮56.2ms ｜ 点击 发起9.5 返回31.6 ｜ 请求焦点 调用2.6 UI执行7.0 完成11.5 ｜ 释放焦点 调用35.1 UI执行46.1 完成50.9 ｜ 等到点击线程结束55.0 ｜ 点击线程唤醒8.4ms
+16:52:43.783/W: 本轮未完整完成，不计入成功次数
+16:52:44.668/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:44.676/D: 第1次 整轮64.1ms ｜ 点击 发起8.9 返回26.6 ｜ 请求焦点 调用8.0 UI执行15.9 完成22.6 ｜ 释放焦点 调用45.6 UI执行57.1 完成58.3 ｜ 等到点击线程结束63.1 ｜ 点击线程唤醒4.4ms
+16:52:44.679/W: 本轮未完整完成，不计入成功次数
+16:52:45.524/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:45.528/D: 第1次 整轮52.6ms ｜ 点击 发起5.1 返回18.5 ｜ 请求焦点 调用2.9 UI执行9.1 完成15.4 ｜ 释放焦点 调用40.6 UI执行47.9 完成48.7 ｜ 等到点击线程结束52.1 ｜ 点击线程唤醒3.6ms
+16:52:45.536/W: 本轮未完整完成，不计入成功次数
+16:52:46.366/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:46.372/D: 第1次 整轮70.1ms ｜ 点击 发起5.9 返回15.3 ｜ 请求焦点 调用2.6 UI执行6.2 完成11.8 ｜ 释放焦点 调用36.2 UI执行51.5 完成61.9 ｜ 等到点击线程结束69.4 ｜ 点击线程唤醒4.7ms
+16:52:46.375/W: 本轮未完整完成，不计入成功次数
+16:52:47.261/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:47.265/D: 第1次 整轮87.9ms ｜ 点击 发起4.6 返回27.4 ｜ 请求焦点 调用9.1 UI执行12.3 完成22.0 ｜ 释放焦点 调用45.8 UI执行74.2 完成83.7 ｜ 等到点击线程结束87.3 ｜ 点击线程唤醒2.5ms
+16:52:47.268/W: 本轮未完整完成，不计入成功次数
+16:52:48.124/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:48.126/D: 第1次 整轮57.3ms ｜ 点击 发起3.0 返回20.8 ｜ 请求焦点 调用2.5 UI执行3.8 完成19.6 ｜ 释放焦点 调用45.5 UI执行50.8 完成54.9 ｜ 等到点击线程结束57.1 ｜ 点击线程唤醒1.7ms
+16:52:48.139/W: 本轮未完整完成，不计入成功次数
+16:52:49.028/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:49.036/D: 第1次 整轮70.3ms ｜ 点击 发起2.3 返回32.4 ｜ 请求焦点 调用0.6 UI执行2.4 完成12.8 ｜ 释放焦点 调用36.1 UI执行54.2 完成56.3 ｜ 等到点击线程结束69.4 ｜ 点击线程唤醒2.0ms
+16:52:49.042/W: 本轮未完整完成，不计入成功次数
+16:52:49.878/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:49.887/D: 第1次 整轮67.4ms ｜ 点击 发起8.6 返回62.3 ｜ 请求焦点 调用3.4 UI执行6.3 完成9.3 ｜ 释放焦点 调用35.0 UI执行61.0 完成62.0 ｜ 等到点击线程结束64.6 ｜ ⚠点击返回晚于失焦（HOLD_MS/OVERLAP_MS 偏小或 UI 忙） ｜ 点击线程唤醒6.5ms
+16:52:49.892/W: 本轮未完整完成，不计入成功次数
+16:52:50.684/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:50.689/D: 第1次 整轮71.7ms ｜ 点击 发起6.8 返回23.5 ｜ 请求焦点 调用3.7 UI执行6.0 完成21.9 ｜ 释放焦点 调用52.4 UI执行63.5 完成66.0 ｜ 等到点击线程结束70.2 ｜ 点击线程唤醒5.7ms
+16:52:50.694/W: 本轮未完整完成，不计入成功次数
+16:52:51.541/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:51.547/D: 第1次 整轮72.1ms ｜ 点击 发起5.7 返回39.5 ｜ 请求焦点 调用5.2 UI执行6.4 完成13.9 ｜ 释放焦点 调用40.0 UI执行50.2 完成59.5 ｜ 等到点击线程结束71.0 ｜ 点击线程唤醒3.9ms
+16:52:51.550/W: 本轮未完整完成，不计入成功次数
+16:52:52.375/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:52.388/D: 第1次 整轮68.7ms ｜ 点击 发起3.2 返回41.9 ｜ 请求焦点 调用2.2 UI执行6.0 完成15.2 ｜ 释放焦点 调用42.5 UI执行57.3 完成63.8 ｜ 等到点击线程结束67.9 ｜ 点击线程唤醒2.3ms
+16:52:52.390/W: 本轮未完整完成，不计入成功次数
+16:52:53.213/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:53.219/D: 第1次 整轮69.5ms ｜ 点击 发起3.6 返回25.2 ｜ 请求焦点 调用5.0 UI执行11.7 完成21.1 ｜ 释放焦点 调用45.9 UI执行58.5 完成63.6 ｜ 等到点击线程结束68.4 ｜ 点击线程唤醒1.4ms
+16:52:53.223/W: 本轮未完整完成，不计入成功次数
+16:52:54.057/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:54.061/D: 第1次 整轮71.6ms ｜ 点击 发起3.9 返回45.7 ｜ 请求焦点 调用3.5 UI执行4.9 完成21.8 ｜ 释放焦点 调用46.7 UI执行60.0 完成66.1 ｜ 等到点击线程结束70.7 ｜ 点击线程唤醒2.2ms
+16:52:54.068/W: 本轮未完整完成，不计入成功次数
+16:52:54.921/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:54.927/D: 第1次 整轮75.3ms ｜ 点击 发起5.5 返回26.0 ｜ 请求焦点 调用5.6 UI执行7.3 完成12.6 ｜ 释放焦点 调用36.0 UI执行64.9 完成70.2 ｜ 等到点击线程结束74.4 ｜ 点击线程唤醒3.8ms
+16:52:54.933/W: 本轮未完整完成，不计入成功次数
+16:52:55.853/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:55.862/D: 第1次 整轮69.8ms ｜ 点击 发起4.5 返回37.6 ｜ 请求焦点 调用2.7 UI执行4.5 完成8.6 ｜ 释放焦点 调用44.8 UI执行59.2 完成60.5 ｜ 等到点击线程结束68.8 ｜ 点击线程唤醒3.2ms
+16:52:55.865/W: 本轮未完整完成，不计入成功次数
+16:52:56.728/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:56.732/D: 第1次 整轮58.4ms ｜ 点击 发起4.5 返回50.8 ｜ 请求焦点 调用4.1 UI执行7.3 完成14.8 ｜ 释放焦点 调用40.1 UI执行53.6 完成55.5 ｜ 等到点击线程结束57.9 ｜ 点击线程唤醒3.1ms
+16:52:56.734/W: 本轮未完整完成，不计入成功次数
+16:52:57.669/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:57.672/D: 第1次 整轮54.5ms ｜ 点击 发起3.4 返回15.3 ｜ 请求焦点 调用2.8 UI执行4.4 完成13.5 ｜ 释放焦点 调用39.5 UI执行47.7 完成51.1 ｜ 等到点击线程结束53.9 ｜ 点击线程唤醒2.0ms
+16:52:57.675/W: 本轮未完整完成，不计入成功次数
+16:52:58.921/W: 本轮未确认悬浮窗在释放前持有窗口焦点，已标记为无效
+16:52:58.929/D: 第1次 整轮46.0ms ｜ 点击 发起2.2 返回14.0 ｜ 请求焦点 调用1.6 UI执行3.4 完成12.4 ｜ 释放焦点 调用35.5 UI执行38.6 完成39.0 ｜ 等到点击线程结束43.0 ｜ 点击线程唤醒1.6ms
+16:52:58.933/W: 本轮未完整完成，不计入成功次数
+16:55:00.631/D: ========== 卡帧焦点诊断开始：最近 663 条 / 总事件 663 ==========
+16:55:00.633/D: [KZ-DIAG-SYSTEM] attempts=658 successes=659 errors=0 overwrites=0 exportExpected=663 exportActual=663 exportGaps=0 cycleEnds=27 focusProbeAttempts=108 focusProbeSuccesses=108 focusProbeErrors=0 focusProbeLastState=0 lastRecordError=none
+16:55:00.635/D: [KZ-DIAG] +0.000ms seq=0 cycle=-1 tid=1024 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] diagnostic-script-start | baseline SHA 94c444a145f9f836d5b861978c5664e71714bff3
+16:55:00.637/D: [KZ-DIAG] +102455.569ms seq=1 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.638/D: [KZ-DIAG] +102480.365ms seq=2 cycle=1 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=1 genMatch=true
+16:55:00.640/D: [KZ-DIAG] +102481.788ms seq=3 cycle=1 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.642/D: [KZ-DIAG] +102482.758ms seq=4 cycle=1 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.644/D: [KZ-DIAG] +102483.027ms seq=5 cycle=1 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.645/D: [KZ-DIAG] +102483.511ms seq=6 cycle=1 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.647/D: [KZ-DIAG] +102484.531ms seq=7 cycle=1 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.648/D: [KZ-DIAG] +102494.659ms seq=8 cycle=1 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.649/D: [KZ-DIAG] +102497.573ms seq=9 cycle=1 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.650/D: [KZ-DIAG] +102511.992ms seq=10 cycle=1 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.651/D: [KZ-DIAG] +102513.272ms seq=11 cycle=1 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.652/D: [KZ-DIAG] +102525.993ms seq=12 cycle=1 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.653/D: [KZ-DIAG] +102545.420ms seq=13 cycle=1 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.655/D: [KZ-DIAG] +102548.364ms seq=14 cycle=1 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=62.723
+16:55:00.656/D: [KZ-DIAG] +102549.064ms seq=15 cycle=1 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.657/D: [KZ-DIAG] +102549.240ms seq=16 cycle=1 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.660/D: [KZ-DIAG] +102557.069ms seq=17 cycle=1 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.661/D: [KZ-DIAG] +102563.585ms seq=18 cycle=1 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.663/D: [KZ-DIAG] +102567.104ms seq=19 cycle=1 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.664/D: [KZ-DIAG] +102568.662ms seq=20 cycle=1 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.666/D: [KZ-DIAG] +102573.681ms seq=21 cycle=1 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=4 probeSuccesses=4 probeErrors=0 recordAttempts=21 recordSuccesses=21 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.667/D: [KZ-DIAG] +102581.106ms seq=22 cycle=1 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.669/D: [KZ-DIAG] +102584.288ms seq=23 cycle=1 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=62.723
+16:55:00.670/D: [KZ-DIAG] +102617.087ms seq=24 cycle=-1 tid=2 name=main floating-window-focus-gain | hasFocus=true
+16:55:00.671/D: [KZ-DIAG] +102658.446ms seq=25 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.672/D: [KZ-DIAG] +103603.450ms seq=26 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.673/D: [KZ-DIAG] +103605.394ms seq=27 cycle=2 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=2 genMatch=true
+16:55:00.674/D: [KZ-DIAG] +103605.980ms seq=28 cycle=2 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.676/D: [KZ-DIAG] +103606.823ms seq=29 cycle=2 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.678/D: [KZ-DIAG] +103606.869ms seq=30 cycle=2 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.679/D: [KZ-DIAG] +103607.314ms seq=31 cycle=2 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.680/D: [KZ-DIAG] +103607.849ms seq=32 cycle=2 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.681/D: [KZ-DIAG] +103609.903ms seq=33 cycle=2 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.682/D: [KZ-DIAG] +103615.416ms seq=34 cycle=2 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.684/D: [KZ-DIAG] +103618.159ms seq=35 cycle=2 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.685/D: [KZ-DIAG] +103620.044ms seq=36 cycle=2 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.685/D: [KZ-DIAG] +103622.152ms seq=37 cycle=2 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.685/D: [KZ-DIAG] +103625.318ms seq=38 cycle=2 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.685/D: [KZ-DIAG] +103626.578ms seq=39 cycle=2 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=18.734
+16:55:00.686/D: [KZ-DIAG] +103627.876ms seq=40 cycle=2 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.686/D: [KZ-DIAG] +103644.784ms seq=41 cycle=2 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.686/D: [KZ-DIAG] +103657.480ms seq=42 cycle=2 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.686/D: [KZ-DIAG] +103660.032ms seq=43 cycle=2 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.686/D: [KZ-DIAG] +103662.317ms seq=44 cycle=2 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.687/D: [KZ-DIAG] +103665.736ms seq=45 cycle=2 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.687/D: [KZ-DIAG] +103669.836ms seq=46 cycle=2 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=8 probeSuccesses=8 probeErrors=0 recordAttempts=46 recordSuccesses=46 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.687/D: [KZ-DIAG] +103679.872ms seq=47 cycle=2 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.687/D: [KZ-DIAG] +103683.444ms seq=48 cycle=2 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=18.734
+16:55:00.687/D: [KZ-DIAG] +103692.785ms seq=49 cycle=-1 tid=2 name=main floating-window-focus-gain | hasFocus=true
+16:55:00.687/D: [KZ-DIAG] +103764.295ms seq=50 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.688/D: [KZ-DIAG] +104633.373ms seq=51 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.688/D: [KZ-DIAG] +104636.404ms seq=52 cycle=3 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=3 genMatch=true
+16:55:00.688/D: [KZ-DIAG] +104637.254ms seq=53 cycle=3 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.688/D: [KZ-DIAG] +104637.844ms seq=54 cycle=3 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.688/D: [KZ-DIAG] +104637.858ms seq=55 cycle=3 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.689/D: [KZ-DIAG] +104638.409ms seq=56 cycle=3 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.689/D: [KZ-DIAG] +104639.169ms seq=57 cycle=3 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.689/D: [KZ-DIAG] +104639.730ms seq=58 cycle=3 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.689/D: [KZ-DIAG] +104646.851ms seq=59 cycle=3 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.689/D: [KZ-DIAG] +104649.494ms seq=60 cycle=3 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.690/D: [KZ-DIAG] +104652.266ms seq=61 cycle=3 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.690/D: [KZ-DIAG] +104653.562ms seq=62 cycle=3 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.690/D: [KZ-DIAG] +104653.559ms seq=63 cycle=3 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.690/D: [KZ-DIAG] +104655.430ms seq=64 cycle=3 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=15.838
+16:55:00.690/D: [KZ-DIAG] +104659.344ms seq=65 cycle=3 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.690/D: [KZ-DIAG] +104675.033ms seq=66 cycle=3 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.691/D: [KZ-DIAG] +104684.690ms seq=67 cycle=3 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.691/D: [KZ-DIAG] +104689.353ms seq=68 cycle=3 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.691/D: [KZ-DIAG] +104690.824ms seq=69 cycle=3 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.691/D: [KZ-DIAG] +104692.527ms seq=70 cycle=3 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.691/D: [KZ-DIAG] +104694.107ms seq=71 cycle=3 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=12 probeSuccesses=12 probeErrors=0 recordAttempts=71 recordSuccesses=71 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.692/D: [KZ-DIAG] +104699.209ms seq=72 cycle=3 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.692/D: [KZ-DIAG] +104711.671ms seq=73 cycle=3 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=15.838
+16:55:00.692/D: [KZ-DIAG] +104769.157ms seq=74 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.692/D: [KZ-DIAG] +105614.522ms seq=75 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.692/D: [KZ-DIAG] +105617.886ms seq=76 cycle=4 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=4 genMatch=true
+16:55:00.693/D: [KZ-DIAG] +105618.477ms seq=77 cycle=4 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.693/D: [KZ-DIAG] +105618.969ms seq=78 cycle=4 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.693/D: [KZ-DIAG] +105619.690ms seq=79 cycle=4 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.693/D: [KZ-DIAG] +105620.421ms seq=80 cycle=4 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.693/D: [KZ-DIAG] +105620.533ms seq=81 cycle=4 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.694/D: [KZ-DIAG] +105620.977ms seq=82 cycle=4 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.694/D: [KZ-DIAG] +105621.545ms seq=83 cycle=4 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.694/D: [KZ-DIAG] +105622.695ms seq=84 cycle=4 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.694/D: [KZ-DIAG] +105633.077ms seq=85 cycle=4 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.694/D: [KZ-DIAG] +105636.750ms seq=86 cycle=4 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.695/D: [KZ-DIAG] +105649.545ms seq=87 cycle=4 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.695/D: [KZ-DIAG] +105650.312ms seq=88 cycle=4 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=29.976
+16:55:00.695/D: [KZ-DIAG] +105650.689ms seq=89 cycle=4 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.695/D: [KZ-DIAG] +105659.373ms seq=90 cycle=4 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.695/D: [KZ-DIAG] +105668.023ms seq=91 cycle=4 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.695/D: [KZ-DIAG] +105670.505ms seq=92 cycle=4 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.696/D: [KZ-DIAG] +105671.574ms seq=93 cycle=4 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.696/D: [KZ-DIAG] +105673.485ms seq=94 cycle=4 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.696/D: [KZ-DIAG] +105676.174ms seq=95 cycle=4 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=16 probeSuccesses=16 probeErrors=0 recordAttempts=95 recordSuccesses=95 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.696/D: [KZ-DIAG] +105680.262ms seq=96 cycle=4 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.696/D: [KZ-DIAG] +105684.660ms seq=97 cycle=4 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=29.976
+16:55:00.696/D: [KZ-DIAG] +105751.121ms seq=98 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.696/D: [KZ-DIAG] +106541.617ms seq=99 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.697/D: [KZ-DIAG] +106545.379ms seq=100 cycle=5 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=5 genMatch=true
+16:55:00.697/D: [KZ-DIAG] +106546.114ms seq=101 cycle=5 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.697/D: [KZ-DIAG] +106546.678ms seq=102 cycle=5 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.697/D: [KZ-DIAG] +106546.681ms seq=103 cycle=5 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.697/D: [KZ-DIAG] +106547.181ms seq=104 cycle=5 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.697/D: [KZ-DIAG] +106547.855ms seq=105 cycle=5 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.698/D: [KZ-DIAG] +106548.188ms seq=106 cycle=5 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.698/D: [KZ-DIAG] +106549.178ms seq=107 cycle=5 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.698/D: [KZ-DIAG] +106561.251ms seq=108 cycle=5 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.698/D: [KZ-DIAG] +106564.190ms seq=109 cycle=5 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.698/D: [KZ-DIAG] +106565.979ms seq=110 cycle=5 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.698/D: [KZ-DIAG] +106578.024ms seq=111 cycle=5 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.699/D: [KZ-DIAG] +106579.618ms seq=112 cycle=5 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=31.665
+16:55:00.699/D: [KZ-DIAG] +106580.146ms seq=113 cycle=5 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.699/D: [KZ-DIAG] +106589.327ms seq=114 cycle=5 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.699/D: [KZ-DIAG] +106597.077ms seq=115 cycle=5 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.699/D: [KZ-DIAG] +106599.079ms seq=116 cycle=5 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.699/D: [KZ-DIAG] +106601.452ms seq=117 cycle=5 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.700/D: [KZ-DIAG] +106604.798ms seq=118 cycle=5 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.700/D: [KZ-DIAG] +106611.387ms seq=119 cycle=5 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=20 probeSuccesses=20 probeErrors=0 recordAttempts=118 recordSuccesses=119 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.700/D: [KZ-DIAG] +106613.426ms seq=120 cycle=5 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.700/D: [KZ-DIAG] +106616.654ms seq=121 cycle=5 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=31.665
+16:55:00.700/D: [KZ-DIAG] +106635.369ms seq=122 cycle=-1 tid=2 name=main floating-window-focus-gain | hasFocus=true
+16:55:00.701/D: [KZ-DIAG] +106685.270ms seq=123 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.701/D: [KZ-DIAG] +107861.388ms seq=124 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.701/D: [KZ-DIAG] +107863.266ms seq=125 cycle=6 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=6 genMatch=true
+16:55:00.701/D: [KZ-DIAG] +107866.111ms seq=126 cycle=6 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.701/D: [KZ-DIAG] +107867.510ms seq=127 cycle=6 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.701/D: [KZ-DIAG] +107868.351ms seq=128 cycle=6 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.702/D: [KZ-DIAG] +107869.106ms seq=129 cycle=6 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.702/D: [KZ-DIAG] +107869.947ms seq=130 cycle=6 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.702/D: [KZ-DIAG] +107877.642ms seq=131 cycle=6 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.702/D: [KZ-DIAG] +107880.283ms seq=132 cycle=6 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.702/D: [KZ-DIAG] +107881.788ms seq=133 cycle=6 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.702/D: [KZ-DIAG] +107885.832ms seq=134 cycle=6 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.703/D: [KZ-DIAG] +107888.148ms seq=135 cycle=6 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.703/D: [KZ-DIAG] +107891.164ms seq=136 cycle=6 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.703/D: [KZ-DIAG] +107892.257ms seq=137 cycle=6 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=22.948
+16:55:00.703/D: [KZ-DIAG] +107892.748ms seq=138 cycle=6 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.703/D: [KZ-DIAG] +107912.332ms seq=139 cycle=6 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.704/D: [KZ-DIAG] +107932.355ms seq=140 cycle=6 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.704/D: [KZ-DIAG] +107934.015ms seq=141 cycle=6 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.704/D: [KZ-DIAG] +107936.895ms seq=142 cycle=6 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.704/D: [KZ-DIAG] +107938.709ms seq=143 cycle=6 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.704/D: [KZ-DIAG] +107943.529ms seq=144 cycle=6 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=24 probeSuccesses=24 probeErrors=0 recordAttempts=143 recordSuccesses=144 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.705/D: [KZ-DIAG] +107946.669ms seq=145 cycle=6 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.705/D: [KZ-DIAG] +107957.154ms seq=146 cycle=6 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=22.948
+16:55:00.705/D: [KZ-DIAG] +107978.347ms seq=147 cycle=-1 tid=2 name=main floating-window-focus-gain | hasFocus=true
+16:55:00.705/D: [KZ-DIAG] +108061.607ms seq=148 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.705/D: [KZ-DIAG] +108715.673ms seq=149 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.706/D: [KZ-DIAG] +108718.220ms seq=150 cycle=7 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=7 genMatch=true
+16:55:00.706/D: [KZ-DIAG] +108723.333ms seq=151 cycle=7 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.706/D: [KZ-DIAG] +108725.284ms seq=152 cycle=7 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.706/D: [KZ-DIAG] +108725.286ms seq=153 cycle=7 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.706/D: [KZ-DIAG] +108725.977ms seq=154 cycle=7 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.706/D: [KZ-DIAG] +108726.876ms seq=155 cycle=7 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.707/D: [KZ-DIAG] +108736.541ms seq=156 cycle=7 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.707/D: [KZ-DIAG] +108738.502ms seq=157 cycle=7 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.707/D: [KZ-DIAG] +108743.710ms seq=158 cycle=7 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.707/D: [KZ-DIAG] +108746.777ms seq=159 cycle=7 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.708/D: [KZ-DIAG] +108748.488ms seq=160 cycle=7 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.708/D: [KZ-DIAG] +108751.343ms seq=161 cycle=7 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.708/D: [KZ-DIAG] +108751.344ms seq=162 cycle=7 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=24.461
+16:55:00.708/D: [KZ-DIAG] +108751.780ms seq=163 cycle=7 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.709/D: [KZ-DIAG] +108776.694ms seq=164 cycle=7 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.710/D: [KZ-DIAG] +108786.406ms seq=165 cycle=7 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.711/D: [KZ-DIAG] +108789.356ms seq=166 cycle=7 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.711/D: [KZ-DIAG] +108790.402ms seq=167 cycle=7 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.711/D: [KZ-DIAG] +108792.098ms seq=168 cycle=7 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.712/D: [KZ-DIAG] +108794.182ms seq=169 cycle=-1 tid=2 name=main floating-window-focus-gain | hasFocus=true
+16:55:00.712/D: [KZ-DIAG] +108794.289ms seq=170 cycle=7 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=28 probeSuccesses=28 probeErrors=0 recordAttempts=168 recordSuccesses=168 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.712/D: [KZ-DIAG] +108805.004ms seq=171 cycle=7 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.713/D: [KZ-DIAG] +108811.265ms seq=172 cycle=7 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=24.461
+16:55:00.713/D: [KZ-DIAG] +108850.487ms seq=173 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.713/D: [KZ-DIAG] +109575.281ms seq=174 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.713/D: [KZ-DIAG] +109577.854ms seq=175 cycle=8 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=8 genMatch=true
+16:55:00.714/D: [KZ-DIAG] +109578.360ms seq=176 cycle=8 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.714/D: [KZ-DIAG] +109578.869ms seq=177 cycle=8 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.714/D: [KZ-DIAG] +109579.181ms seq=178 cycle=8 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.714/D: [KZ-DIAG] +109579.673ms seq=179 cycle=8 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.715/D: [KZ-DIAG] +109580.230ms seq=180 cycle=8 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.715/D: [KZ-DIAG] +109581.461ms seq=181 cycle=8 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.715/D: [KZ-DIAG] +109584.661ms seq=182 cycle=8 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.715/D: [KZ-DIAG] +109585.941ms seq=183 cycle=8 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.716/D: [KZ-DIAG] +109589.746ms seq=184 cycle=8 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.716/D: [KZ-DIAG] +109591.955ms seq=185 cycle=8 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.716/D: [KZ-DIAG] +109595.791ms seq=186 cycle=8 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.716/D: [KZ-DIAG] +109596.904ms seq=187 cycle=8 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=16.983
+16:55:00.717/D: [KZ-DIAG] +109597.575ms seq=188 cycle=8 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.717/D: [KZ-DIAG] +109613.732ms seq=189 cycle=8 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.717/D: [KZ-DIAG] +109624.680ms seq=190 cycle=8 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.717/D: [KZ-DIAG] +109625.738ms seq=191 cycle=8 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.718/D: [KZ-DIAG] +109626.399ms seq=192 cycle=8 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.718/D: [KZ-DIAG] +109627.527ms seq=193 cycle=8 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.718/D: [KZ-DIAG] +109633.487ms seq=194 cycle=8 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=32 probeSuccesses=32 probeErrors=0 recordAttempts=193 recordSuccesses=193 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.719/D: [KZ-DIAG] +109636.590ms seq=195 cycle=8 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.719/D: [KZ-DIAG] +109646.121ms seq=196 cycle=8 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=16.983
+16:55:00.719/D: [KZ-DIAG] +109720.856ms seq=197 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.719/D: [KZ-DIAG] +110481.363ms seq=198 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.720/D: [KZ-DIAG] +110484.286ms seq=199 cycle=9 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=9 genMatch=true
+16:55:00.720/D: [KZ-DIAG] +110485.304ms seq=200 cycle=9 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.720/D: [KZ-DIAG] +110486.156ms seq=201 cycle=9 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.720/D: [KZ-DIAG] +110487.149ms seq=202 cycle=9 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.720/D: [KZ-DIAG] +110488.915ms seq=203 cycle=9 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.721/D: [KZ-DIAG] +110488.847ms seq=204 cycle=9 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.721/D: [KZ-DIAG] +110490.035ms seq=205 cycle=9 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.722/D: [KZ-DIAG] +110496.522ms seq=206 cycle=9 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.722/D: [KZ-DIAG] +110498.133ms seq=207 cycle=9 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.722/D: [KZ-DIAG] +110501.137ms seq=208 cycle=9 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.722/D: [KZ-DIAG] +110502.921ms seq=209 cycle=9 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.723/D: [KZ-DIAG] +110503.794ms seq=210 cycle=9 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.723/D: [KZ-DIAG] +110504.900ms seq=211 cycle=9 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=15.798
+16:55:00.723/D: [KZ-DIAG] +110505.446ms seq=212 cycle=9 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.723/D: [KZ-DIAG] +110525.126ms seq=213 cycle=9 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.723/D: [KZ-DIAG] +110537.703ms seq=214 cycle=9 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.724/D: [KZ-DIAG] +110545.138ms seq=215 cycle=9 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.724/D: [KZ-DIAG] +110552.070ms seq=216 cycle=9 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.724/D: [KZ-DIAG] +110555.943ms seq=217 cycle=9 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.724/D: [KZ-DIAG] +110558.352ms seq=218 cycle=9 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=36 probeSuccesses=36 probeErrors=0 recordAttempts=217 recordSuccesses=217 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.724/D: [KZ-DIAG] +110561.270ms seq=219 cycle=9 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.724/D: [KZ-DIAG] +110567.563ms seq=220 cycle=9 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=15.798
+16:55:00.725/D: [KZ-DIAG] +110592.465ms seq=221 cycle=-1 tid=2 name=main floating-window-focus-gain | hasFocus=true
+16:55:00.725/D: [KZ-DIAG] +110655.092ms seq=222 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.725/D: [KZ-DIAG] +111472.851ms seq=223 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.725/D: [KZ-DIAG] +111474.474ms seq=224 cycle=10 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=10 genMatch=true
+16:55:00.725/D: [KZ-DIAG] +111475.422ms seq=225 cycle=10 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.726/D: [KZ-DIAG] +111476.312ms seq=226 cycle=10 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.726/D: [KZ-DIAG] +111476.322ms seq=227 cycle=10 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.726/D: [KZ-DIAG] +111477.279ms seq=228 cycle=10 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.726/D: [KZ-DIAG] +111480.164ms seq=229 cycle=10 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.726/D: [KZ-DIAG] +111482.302ms seq=230 cycle=10 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.726/D: [KZ-DIAG] +111483.502ms seq=231 cycle=10 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.727/D: [KZ-DIAG] +111485.108ms seq=232 cycle=10 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.727/D: [KZ-DIAG] +111486.482ms seq=233 cycle=10 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.727/D: [KZ-DIAG] +111488.918ms seq=234 cycle=10 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.727/D: [KZ-DIAG] +111505.157ms seq=235 cycle=10 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.727/D: [KZ-DIAG] +111506.275ms seq=236 cycle=10 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=28.765
+16:55:00.728/D: [KZ-DIAG] +111506.819ms seq=237 cycle=10 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.728/D: [KZ-DIAG] +111508.815ms seq=238 cycle=10 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.728/D: [KZ-DIAG] +111517.781ms seq=239 cycle=10 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.728/D: [KZ-DIAG] +111519.554ms seq=240 cycle=10 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.728/D: [KZ-DIAG] +111521.961ms seq=241 cycle=10 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.729/D: [KZ-DIAG] +111524.453ms seq=242 cycle=10 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.729/D: [KZ-DIAG] +111526.381ms seq=243 cycle=10 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=40 probeSuccesses=40 probeErrors=0 recordAttempts=241 recordSuccesses=242 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.729/D: [KZ-DIAG] +111529.738ms seq=244 cycle=10 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.729/D: [KZ-DIAG] +111536.631ms seq=245 cycle=10 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=28.765
+16:55:00.729/D: [KZ-DIAG] +111609.898ms seq=246 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.730/D: [KZ-DIAG] +112359.417ms seq=247 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.730/D: [KZ-DIAG] +112361.238ms seq=248 cycle=11 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=11 genMatch=true
+16:55:00.730/D: [KZ-DIAG] +112367.054ms seq=249 cycle=11 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.730/D: [KZ-DIAG] +112368.327ms seq=250 cycle=11 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.730/D: [KZ-DIAG] +112368.517ms seq=251 cycle=11 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.731/D: [KZ-DIAG] +112369.114ms seq=252 cycle=11 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.731/D: [KZ-DIAG] +112369.850ms seq=253 cycle=11 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.731/D: [KZ-DIAG] +112375.408ms seq=254 cycle=11 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.731/D: [KZ-DIAG] +112379.556ms seq=255 cycle=11 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.731/D: [KZ-DIAG] +112380.669ms seq=256 cycle=11 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.731/D: [KZ-DIAG] +112382.712ms seq=257 cycle=11 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.732/D: [KZ-DIAG] +112384.105ms seq=258 cycle=11 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.732/D: [KZ-DIAG] +112386.719ms seq=259 cycle=11 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.732/D: [KZ-DIAG] +112387.975ms seq=260 cycle=11 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=18.568
+16:55:00.732/D: [KZ-DIAG] +112388.645ms seq=261 cycle=11 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.732/D: [KZ-DIAG] +112405.656ms seq=262 cycle=11 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.732/D: [KZ-DIAG] +112410.245ms seq=263 cycle=11 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.733/D: [KZ-DIAG] +112417.545ms seq=264 cycle=11 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.733/D: [KZ-DIAG] +112418.190ms seq=265 cycle=11 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.733/D: [KZ-DIAG] +112418.709ms seq=266 cycle=11 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.733/D: [KZ-DIAG] +112419.773ms seq=267 cycle=11 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=44 probeSuccesses=44 probeErrors=0 recordAttempts=265 recordSuccesses=266 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.733/D: [KZ-DIAG] +112424.139ms seq=268 cycle=11 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.734/D: [KZ-DIAG] +112433.033ms seq=269 cycle=11 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=18.568
+16:55:00.734/D: [KZ-DIAG] +112508.110ms seq=270 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.734/D: [KZ-DIAG] +113225.900ms seq=271 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.734/D: [KZ-DIAG] +113227.956ms seq=272 cycle=12 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=12 genMatch=true
+16:55:00.734/D: [KZ-DIAG] +113229.325ms seq=273 cycle=12 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.735/D: [KZ-DIAG] +113230.063ms seq=274 cycle=12 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.735/D: [KZ-DIAG] +113230.739ms seq=275 cycle=12 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.735/D: [KZ-DIAG] +113231.388ms seq=276 cycle=12 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.735/D: [KZ-DIAG] +113233.314ms seq=277 cycle=12 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.735/D: [KZ-DIAG] +113236.080ms seq=278 cycle=12 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.736/D: [KZ-DIAG] +113237.787ms seq=279 cycle=12 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.736/D: [KZ-DIAG] +113239.839ms seq=280 cycle=12 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.736/D: [KZ-DIAG] +113242.540ms seq=281 cycle=12 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.736/D: [KZ-DIAG] +113243.979ms seq=282 cycle=12 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.736/D: [KZ-DIAG] +113244.469ms seq=283 cycle=12 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.736/D: [KZ-DIAG] +113247.254ms seq=284 cycle=12 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=15.144
+16:55:00.737/D: [KZ-DIAG] +113247.763ms seq=285 cycle=12 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.737/D: [KZ-DIAG] +113267.685ms seq=286 cycle=12 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.737/D: [KZ-DIAG] +113274.376ms seq=287 cycle=12 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.737/D: [KZ-DIAG] +113275.223ms seq=288 cycle=12 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.737/D: [KZ-DIAG] +113275.515ms seq=289 cycle=12 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.738/D: [KZ-DIAG] +113276.039ms seq=290 cycle=12 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.738/D: [KZ-DIAG] +113277.387ms seq=291 cycle=12 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=48 probeSuccesses=48 probeErrors=0 recordAttempts=289 recordSuccesses=290 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.738/D: [KZ-DIAG] +113279.838ms seq=292 cycle=12 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.738/D: [KZ-DIAG] +113289.388ms seq=293 cycle=12 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=15.144
+16:55:00.738/D: [KZ-DIAG] +113347.667ms seq=294 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.738/D: [KZ-DIAG] +114049.780ms seq=295 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.739/D: [KZ-DIAG] +114055.407ms seq=296 cycle=13 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=13 genMatch=true
+16:55:00.739/D: [KZ-DIAG] +114056.321ms seq=297 cycle=13 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.739/D: [KZ-DIAG] +114057.090ms seq=298 cycle=13 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.739/D: [KZ-DIAG] +114058.670ms seq=299 cycle=13 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.739/D: [KZ-DIAG] +114059.699ms seq=300 cycle=13 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.739/D: [KZ-DIAG] +114060.471ms seq=301 cycle=13 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.740/D: [KZ-DIAG] +114061.384ms seq=302 cycle=13 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.740/D: [KZ-DIAG] +114061.929ms seq=303 cycle=13 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.740/D: [KZ-DIAG] +114064.572ms seq=304 cycle=13 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.740/D: [KZ-DIAG] +114065.883ms seq=305 cycle=13 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.740/D: [KZ-DIAG] +114068.134ms seq=306 cycle=13 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.740/D: [KZ-DIAG] +114069.606ms seq=307 cycle=13 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.741/D: [KZ-DIAG] +114070.546ms seq=308 cycle=13 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=10.787
+16:55:00.741/D: [KZ-DIAG] +114071.412ms seq=309 cycle=13 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.741/D: [KZ-DIAG] +114090.140ms seq=310 cycle=13 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.741/D: [KZ-DIAG] +114103.505ms seq=311 cycle=13 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.741/D: [KZ-DIAG] +114105.765ms seq=312 cycle=13 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.742/D: [KZ-DIAG] +114106.762ms seq=313 cycle=13 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.742/D: [KZ-DIAG] +114115.228ms seq=314 cycle=13 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.743/D: [KZ-DIAG] +114119.456ms seq=315 cycle=13 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=52 probeSuccesses=52 probeErrors=0 recordAttempts=313 recordSuccesses=314 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.743/D: [KZ-DIAG] +114124.472ms seq=316 cycle=13 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.744/D: [KZ-DIAG] +114128.462ms seq=317 cycle=13 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=10.787
+16:55:00.745/D: [KZ-DIAG] +114173.770ms seq=318 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.745/D: [KZ-DIAG] +114927.518ms seq=319 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.745/D: [KZ-DIAG] +114930.701ms seq=320 cycle=14 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=14 genMatch=true
+16:55:00.746/D: [KZ-DIAG] +114931.902ms seq=321 cycle=14 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.746/D: [KZ-DIAG] +114932.674ms seq=322 cycle=14 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.746/D: [KZ-DIAG] +114933.365ms seq=323 cycle=14 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.746/D: [KZ-DIAG] +114934.246ms seq=324 cycle=14 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.747/D: [KZ-DIAG] +114938.244ms seq=325 cycle=14 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.747/D: [KZ-DIAG] +114941.295ms seq=326 cycle=14 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.747/D: [KZ-DIAG] +114947.530ms seq=327 cycle=14 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.747/D: [KZ-DIAG] +114949.653ms seq=328 cycle=14 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.747/D: [KZ-DIAG] +114951.124ms seq=329 cycle=14 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.747/D: [KZ-DIAG] +114952.189ms seq=330 cycle=14 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.748/D: [KZ-DIAG] +114953.894ms seq=331 cycle=14 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.748/D: [KZ-DIAG] +114958.006ms seq=332 cycle=14 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=23.984
+16:55:00.748/D: [KZ-DIAG] +114958.678ms seq=333 cycle=14 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.748/D: [KZ-DIAG] +114973.888ms seq=334 cycle=14 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.748/D: [KZ-DIAG] +114999.020ms seq=335 cycle=14 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.748/D: [KZ-DIAG] +115002.080ms seq=336 cycle=14 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.749/D: [KZ-DIAG] +115007.833ms seq=337 cycle=14 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.749/D: [KZ-DIAG] +115011.351ms seq=338 cycle=14 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.749/D: [KZ-DIAG] +115014.869ms seq=339 cycle=14 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=56 probeSuccesses=56 probeErrors=0 recordAttempts=337 recordSuccesses=338 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.749/D: [KZ-DIAG] +115017.033ms seq=340 cycle=14 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.749/D: [KZ-DIAG] +115021.207ms seq=341 cycle=14 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=23.984
+16:55:00.749/D: [KZ-DIAG] +115049.778ms seq=342 cycle=-1 tid=2 name=main floating-window-focus-gain | hasFocus=true
+16:55:00.749/D: [KZ-DIAG] +115118.440ms seq=343 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.750/D: [KZ-DIAG] +115820.545ms seq=344 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.750/D: [KZ-DIAG] +115822.369ms seq=345 cycle=15 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=15 genMatch=true
+16:55:00.750/D: [KZ-DIAG] +115823.586ms seq=346 cycle=15 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.750/D: [KZ-DIAG] +115824.200ms seq=347 cycle=15 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.750/D: [KZ-DIAG] +115824.202ms seq=348 cycle=15 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.750/D: [KZ-DIAG] +115824.692ms seq=349 cycle=15 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.751/D: [KZ-DIAG] +115825.238ms seq=350 cycle=15 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.751/D: [KZ-DIAG] +115825.501ms seq=351 cycle=15 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.751/D: [KZ-DIAG] +115828.866ms seq=352 cycle=15 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.751/D: [KZ-DIAG] +115834.505ms seq=353 cycle=15 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.751/D: [KZ-DIAG] +115841.235ms seq=354 cycle=15 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.751/D: [KZ-DIAG] +115842.541ms seq=355 cycle=15 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.752/D: [KZ-DIAG] +115842.563ms seq=356 cycle=15 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.752/D: [KZ-DIAG] +115843.326ms seq=357 cycle=15 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=18.369
+16:55:00.752/D: [KZ-DIAG] +115847.481ms seq=358 cycle=15 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.752/D: [KZ-DIAG] +115867.093ms seq=359 cycle=15 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.752/D: [KZ-DIAG] +115870.991ms seq=360 cycle=15 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.752/D: [KZ-DIAG] +115872.488ms seq=361 cycle=15 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.753/D: [KZ-DIAG] +115873.059ms seq=362 cycle=15 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.753/D: [KZ-DIAG] +115876.499ms seq=363 cycle=15 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.753/D: [KZ-DIAG] +115877.762ms seq=364 cycle=15 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=60 probeSuccesses=60 probeErrors=0 recordAttempts=360 recordSuccesses=362 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.753/D: [KZ-DIAG] +115879.214ms seq=365 cycle=15 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.753/D: [KZ-DIAG] +115892.567ms seq=366 cycle=15 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=18.369
+16:55:00.754/D: [KZ-DIAG] +115945.667ms seq=367 cycle=-1 tid=2 name=main floating-window-focus-gain | hasFocus=true
+16:55:00.754/D: [KZ-DIAG] +115962.343ms seq=368 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.754/D: [KZ-DIAG] +116713.858ms seq=369 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.754/D: [KZ-DIAG] +116717.271ms seq=370 cycle=16 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=16 genMatch=true
+16:55:00.754/D: [KZ-DIAG] +116717.486ms seq=371 cycle=16 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.754/D: [KZ-DIAG] +116717.640ms seq=372 cycle=16 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.755/D: [KZ-DIAG] +116717.933ms seq=373 cycle=16 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.755/D: [KZ-DIAG] +116718.590ms seq=374 cycle=16 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.755/D: [KZ-DIAG] +116719.133ms seq=375 cycle=16 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.756/D: [KZ-DIAG] +116719.745ms seq=376 cycle=16 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.756/D: [KZ-DIAG] +116721.224ms seq=377 cycle=16 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.756/D: [KZ-DIAG] +116727.510ms seq=378 cycle=16 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.756/D: [KZ-DIAG] +116729.521ms seq=379 cycle=16 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.756/D: [KZ-DIAG] +116731.496ms seq=380 cycle=16 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.756/D: [KZ-DIAG] +116748.844ms seq=381 cycle=16 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.757/D: [KZ-DIAG] +116752.414ms seq=382 cycle=16 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=31.502
+16:55:00.757/D: [KZ-DIAG] +116752.911ms seq=383 cycle=16 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.757/D: [KZ-DIAG] +116752.933ms seq=384 cycle=16 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.757/D: [KZ-DIAG] +116768.787ms seq=385 cycle=16 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.757/D: [KZ-DIAG] +116770.658ms seq=386 cycle=16 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.757/D: [KZ-DIAG] +116771.848ms seq=387 cycle=16 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.758/D: [KZ-DIAG] +116773.167ms seq=388 cycle=16 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.758/D: [KZ-DIAG] +116777.225ms seq=389 cycle=16 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=64 probeSuccesses=64 probeErrors=0 recordAttempts=385 recordSuccesses=386 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.758/D: [KZ-DIAG] +116787.128ms seq=390 cycle=16 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.758/D: [KZ-DIAG] +116794.861ms seq=391 cycle=16 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=31.502
+16:55:00.758/D: [KZ-DIAG] +116813.292ms seq=392 cycle=-1 tid=2 name=main floating-window-focus-gain | hasFocus=true
+16:55:00.758/D: [KZ-DIAG] +116874.528ms seq=393 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.759/D: [KZ-DIAG] +117555.713ms seq=394 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.759/D: [KZ-DIAG] +117570.701ms seq=395 cycle=17 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=17 genMatch=true
+16:55:00.759/D: [KZ-DIAG] +117571.926ms seq=396 cycle=17 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.759/D: [KZ-DIAG] +117572.661ms seq=397 cycle=17 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.759/D: [KZ-DIAG] +117573.214ms seq=398 cycle=17 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.759/D: [KZ-DIAG] +117575.443ms seq=399 cycle=17 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.760/D: [KZ-DIAG] +117576.722ms seq=400 cycle=17 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.760/D: [KZ-DIAG] +117576.974ms seq=401 cycle=17 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.761/D: [KZ-DIAG] +117577.761ms seq=402 cycle=17 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.762/D: [KZ-DIAG] +117578.349ms seq=403 cycle=17 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.762/D: [KZ-DIAG] +117578.640ms seq=404 cycle=17 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.762/D: [KZ-DIAG] +117582.394ms seq=405 cycle=17 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.762/D: [KZ-DIAG] +117603.909ms seq=406 cycle=17 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.762/D: [KZ-DIAG] +117629.345ms seq=407 cycle=17 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.762/D: [KZ-DIAG] +117629.594ms seq=408 cycle=17 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.763/D: [KZ-DIAG] +117630.390ms seq=409 cycle=17 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.763/D: [KZ-DIAG] +117630.660ms seq=410 cycle=17 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.763/D: [KZ-DIAG] +117631.318ms seq=411 cycle=17 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.763/D: [KZ-DIAG] +117632.013ms seq=412 cycle=17 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=55.249
+16:55:00.763/D: [KZ-DIAG] +117632.146ms seq=413 cycle=17 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=68 probeSuccesses=68 probeErrors=0 recordAttempts=408 recordSuccesses=409 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.763/D: [KZ-DIAG] +117632.113ms seq=414 cycle=17 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.764/D: [KZ-DIAG] +117634.537ms seq=415 cycle=17 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.764/D: [KZ-DIAG] +117645.056ms seq=416 cycle=17 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=55.249
+16:55:00.764/D: [KZ-DIAG] +117752.063ms seq=417 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.764/D: [KZ-DIAG] +118366.704ms seq=418 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.764/D: [KZ-DIAG] +118369.777ms seq=419 cycle=18 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=18 genMatch=true
+16:55:00.764/D: [KZ-DIAG] +118370.713ms seq=420 cycle=18 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.764/D: [KZ-DIAG] +118373.915ms seq=421 cycle=18 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.765/D: [KZ-DIAG] +118372.685ms seq=422 cycle=18 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.765/D: [KZ-DIAG] +118374.784ms seq=423 cycle=18 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.765/D: [KZ-DIAG] +118375.465ms seq=424 cycle=18 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.765/D: [KZ-DIAG] +118376.352ms seq=425 cycle=18 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.765/D: [KZ-DIAG] +118379.070ms seq=426 cycle=18 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.765/D: [KZ-DIAG] +118381.910ms seq=427 cycle=18 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.765/D: [KZ-DIAG] +118390.678ms seq=428 cycle=18 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.766/D: [KZ-DIAG] +118391.933ms seq=429 cycle=18 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.766/D: [KZ-DIAG] +118392.600ms seq=430 cycle=18 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.766/D: [KZ-DIAG] +118393.499ms seq=431 cycle=18 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=18.028
+16:55:00.766/D: [KZ-DIAG] +118393.826ms seq=432 cycle=18 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.766/D: [KZ-DIAG] +118419.965ms seq=433 cycle=18 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.766/D: [KZ-DIAG] +118429.676ms seq=434 cycle=18 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.767/D: [KZ-DIAG] +118432.536ms seq=435 cycle=18 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.767/D: [KZ-DIAG] +118433.482ms seq=436 cycle=18 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.767/D: [KZ-DIAG] +118434.860ms seq=437 cycle=18 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.767/D: [KZ-DIAG] +118437.740ms seq=438 cycle=18 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=72 probeSuccesses=72 probeErrors=0 recordAttempts=434 recordSuccesses=435 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.767/D: [KZ-DIAG] +118439.963ms seq=439 cycle=18 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.767/D: [KZ-DIAG] +118447.260ms seq=440 cycle=18 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=18.028
+16:55:00.767/D: [KZ-DIAG] +118467.412ms seq=441 cycle=-1 tid=2 name=main floating-window-focus-gain | hasFocus=true
+16:55:00.768/D: [KZ-DIAG] +118533.221ms seq=442 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.768/D: [KZ-DIAG] +119224.141ms seq=443 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.768/D: [KZ-DIAG] +119228.391ms seq=444 cycle=19 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=19 genMatch=true
+16:55:00.768/D: [KZ-DIAG] +119229.993ms seq=445 cycle=19 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.768/D: [KZ-DIAG] +119232.686ms seq=446 cycle=19 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.768/D: [KZ-DIAG] +119232.754ms seq=447 cycle=19 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.769/D: [KZ-DIAG] +119233.138ms seq=448 cycle=19 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.769/D: [KZ-DIAG] +119233.599ms seq=449 cycle=19 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.769/D: [KZ-DIAG] +119233.897ms seq=450 cycle=19 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.769/D: [KZ-DIAG] +119235.280ms seq=451 cycle=19 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.769/D: [KZ-DIAG] +119236.827ms seq=452 cycle=19 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.769/D: [KZ-DIAG] +119240.734ms seq=453 cycle=19 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.770/D: [KZ-DIAG] +119245.441ms seq=454 cycle=19 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.770/D: [KZ-DIAG] +119266.808ms seq=455 cycle=19 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.770/D: [KZ-DIAG] +119267.465ms seq=456 cycle=19 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.770/D: [KZ-DIAG] +119268.452ms seq=457 cycle=19 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=34.388
+16:55:00.770/D: [KZ-DIAG] +119268.906ms seq=458 cycle=19 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.770/D: [KZ-DIAG] +119276.392ms seq=459 cycle=19 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.770/D: [KZ-DIAG] +119277.650ms seq=460 cycle=19 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.771/D: [KZ-DIAG] +119280.217ms seq=461 cycle=19 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.771/D: [KZ-DIAG] +119285.376ms seq=462 cycle=19 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.771/D: [KZ-DIAG] +119294.719ms seq=463 cycle=19 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=76 probeSuccesses=76 probeErrors=0 recordAttempts=459 recordSuccesses=460 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.771/D: [KZ-DIAG] +119299.469ms seq=464 cycle=19 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.771/D: [KZ-DIAG] +119302.800ms seq=465 cycle=19 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=34.388
+16:55:00.771/D: [KZ-DIAG] +119364.453ms seq=466 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.771/D: [KZ-DIAG] +120058.910ms seq=467 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.772/D: [KZ-DIAG] +120063.744ms seq=468 cycle=20 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=20 genMatch=true
+16:55:00.772/D: [KZ-DIAG] +120064.569ms seq=469 cycle=20 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.772/D: [KZ-DIAG] +120065.295ms seq=470 cycle=20 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.772/D: [KZ-DIAG] +120065.290ms seq=471 cycle=20 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.772/D: [KZ-DIAG] +120065.752ms seq=472 cycle=20 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.772/D: [KZ-DIAG] +120068.127ms seq=473 cycle=20 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.772/D: [KZ-DIAG] +120068.967ms seq=474 cycle=20 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.773/D: [KZ-DIAG] +120070.597ms seq=475 cycle=20 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.773/D: [KZ-DIAG] +120076.361ms seq=476 cycle=20 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.773/D: [KZ-DIAG] +120078.244ms seq=477 cycle=20 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.773/D: [KZ-DIAG] +120079.679ms seq=478 cycle=20 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.773/D: [KZ-DIAG] +120101.715ms seq=479 cycle=20 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.773/D: [KZ-DIAG] +120104.953ms seq=480 cycle=20 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.774/D: [KZ-DIAG] +120106.132ms seq=481 cycle=20 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=39.897
+16:55:00.774/D: [KZ-DIAG] +120108.873ms seq=482 cycle=20 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.774/D: [KZ-DIAG] +120117.593ms seq=483 cycle=20 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.774/D: [KZ-DIAG] +120119.754ms seq=484 cycle=20 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.774/D: [KZ-DIAG] +120123.697ms seq=485 cycle=20 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.774/D: [KZ-DIAG] +120126.692ms seq=486 cycle=20 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.774/D: [KZ-DIAG] +120128.284ms seq=487 cycle=20 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=80 probeSuccesses=80 probeErrors=0 recordAttempts=483 recordSuccesses=484 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.775/D: [KZ-DIAG] +120131.722ms seq=488 cycle=20 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.775/D: [KZ-DIAG] +120143.722ms seq=489 cycle=20 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=39.897
+16:55:00.775/D: [KZ-DIAG] +120222.179ms seq=490 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.775/D: [KZ-DIAG] +120897.914ms seq=491 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.775/D: [KZ-DIAG] +120902.729ms seq=492 cycle=21 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=21 genMatch=true
+16:55:00.775/D: [KZ-DIAG] +120903.454ms seq=493 cycle=21 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.775/D: [KZ-DIAG] +120903.956ms seq=494 cycle=21 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.776/D: [KZ-DIAG] +120904.300ms seq=495 cycle=21 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.776/D: [KZ-DIAG] +120904.802ms seq=496 cycle=21 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.776/D: [KZ-DIAG] +120905.765ms seq=497 cycle=21 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.776/D: [KZ-DIAG] +120911.381ms seq=498 cycle=21 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.780/D: [KZ-DIAG] +120919.309ms seq=499 cycle=21 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.781/D: [KZ-DIAG] +120920.453ms seq=500 cycle=21 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.782/D: [KZ-DIAG] +120921.750ms seq=501 cycle=21 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.783/D: [KZ-DIAG] +120923.186ms seq=502 cycle=21 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.784/D: [KZ-DIAG] +120925.693ms seq=503 cycle=21 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.786/D: [KZ-DIAG] +120926.819ms seq=504 cycle=21 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=22.157
+16:55:00.787/D: [KZ-DIAG] +120929.032ms seq=505 cycle=21 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.787/D: [KZ-DIAG] +120946.487ms seq=506 cycle=21 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.787/D: [KZ-DIAG] +120954.320ms seq=507 cycle=21 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.787/D: [KZ-DIAG] +120958.545ms seq=508 cycle=21 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.788/D: [KZ-DIAG] +120962.546ms seq=509 cycle=21 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.788/D: [KZ-DIAG] +120964.249ms seq=510 cycle=21 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.788/D: [KZ-DIAG] +120965.891ms seq=511 cycle=21 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=84 probeSuccesses=84 probeErrors=0 recordAttempts=507 recordSuccesses=508 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.788/D: [KZ-DIAG] +120970.170ms seq=512 cycle=21 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.788/D: [KZ-DIAG] +120976.254ms seq=513 cycle=21 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=22.157
+16:55:00.788/D: [KZ-DIAG] +121002.423ms seq=514 cycle=-1 tid=2 name=main floating-window-focus-gain | hasFocus=true
+16:55:00.788/D: [KZ-DIAG] +121031.076ms seq=515 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.789/D: [KZ-DIAG] +121738.093ms seq=516 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.789/D: [KZ-DIAG] +121743.525ms seq=517 cycle=22 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=22 genMatch=true
+16:55:00.789/D: [KZ-DIAG] +121744.294ms seq=518 cycle=22 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.789/D: [KZ-DIAG] +121744.895ms seq=519 cycle=22 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.789/D: [KZ-DIAG] +121745.594ms seq=520 cycle=22 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.790/D: [KZ-DIAG] +121745.829ms seq=521 cycle=22 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.790/D: [KZ-DIAG] +121746.412ms seq=522 cycle=22 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.790/D: [KZ-DIAG] +121746.975ms seq=523 cycle=22 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.790/D: [KZ-DIAG] +121748.300ms seq=524 cycle=22 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.790/D: [KZ-DIAG] +121750.296ms seq=525 cycle=22 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.790/D: [KZ-DIAG] +121763.567ms seq=526 cycle=22 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.791/D: [KZ-DIAG] +121765.158ms seq=527 cycle=22 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.791/D: [KZ-DIAG] +121787.551ms seq=528 cycle=22 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.791/D: [KZ-DIAG] +121789.262ms seq=529 cycle=22 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=42.846
+16:55:00.791/D: [KZ-DIAG] +121788.754ms seq=530 cycle=22 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.791/D: [KZ-DIAG] +121789.664ms seq=531 cycle=22 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.791/D: [KZ-DIAG] +121798.842ms seq=532 cycle=22 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.792/D: [KZ-DIAG] +121800.691ms seq=533 cycle=22 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.792/D: [KZ-DIAG] +121805.930ms seq=534 cycle=22 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.792/D: [KZ-DIAG] +121808.062ms seq=535 cycle=22 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.792/D: [KZ-DIAG] +121810.273ms seq=536 cycle=22 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=88 probeSuccesses=88 probeErrors=0 recordAttempts=532 recordSuccesses=533 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.792/D: [KZ-DIAG] +121813.547ms seq=537 cycle=22 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.792/D: [KZ-DIAG] +121821.736ms seq=538 cycle=22 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=42.846
+16:55:00.792/D: [KZ-DIAG] +121860.617ms seq=539 cycle=-1 tid=2 name=main floating-window-focus-gain | hasFocus=true
+16:55:00.793/D: [KZ-DIAG] +121905.542ms seq=540 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.794/D: [KZ-DIAG] +122600.181ms seq=541 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.794/D: [KZ-DIAG] +122602.900ms seq=542 cycle=23 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=23 genMatch=true
+16:55:00.795/D: [KZ-DIAG] +122604.438ms seq=543 cycle=23 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.795/D: [KZ-DIAG] +122607.584ms seq=544 cycle=23 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.795/D: [KZ-DIAG] +122606.791ms seq=545 cycle=23 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.795/D: [KZ-DIAG] +122607.393ms seq=546 cycle=23 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.796/D: [KZ-DIAG] +122607.973ms seq=547 cycle=23 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.796/D: [KZ-DIAG] +122609.305ms seq=548 cycle=23 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.796/D: [KZ-DIAG] +122610.362ms seq=549 cycle=23 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.796/D: [KZ-DIAG] +122613.349ms seq=550 cycle=23 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.796/D: [KZ-DIAG] +122614.583ms seq=551 cycle=23 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.797/D: [KZ-DIAG] +122616.107ms seq=552 cycle=23 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.797/D: [KZ-DIAG] +122627.817ms seq=553 cycle=23 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.797/D: [KZ-DIAG] +122628.877ms seq=554 cycle=23 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=21.169
+16:55:00.797/D: [KZ-DIAG] +122632.372ms seq=555 cycle=23 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.797/D: [KZ-DIAG] +122637.657ms seq=556 cycle=23 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.797/D: [KZ-DIAG] +122656.520ms seq=557 cycle=23 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.797/D: [KZ-DIAG] +122660.821ms seq=558 cycle=23 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.798/D: [KZ-DIAG] +122668.086ms seq=559 cycle=23 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.798/D: [KZ-DIAG] +122671.665ms seq=560 cycle=23 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.798/D: [KZ-DIAG] +122674.598ms seq=561 cycle=23 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=92 probeSuccesses=92 probeErrors=0 recordAttempts=557 recordSuccesses=558 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.798/D: [KZ-DIAG] +122677.222ms seq=562 cycle=23 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.798/D: [KZ-DIAG] +122686.469ms seq=563 cycle=23 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=21.169
+16:55:00.798/D: [KZ-DIAG] +122738.999ms seq=564 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.799/D: [KZ-DIAG] +123542.530ms seq=565 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.799/D: [KZ-DIAG] +123545.552ms seq=566 cycle=24 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=24 genMatch=true
+16:55:00.799/D: [KZ-DIAG] +123546.323ms seq=567 cycle=24 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.799/D: [KZ-DIAG] +123547.145ms seq=568 cycle=24 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.799/D: [KZ-DIAG] +123547.130ms seq=569 cycle=24 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.799/D: [KZ-DIAG] +123548.668ms seq=570 cycle=24 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.800/D: [KZ-DIAG] +123548.820ms seq=571 cycle=24 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.800/D: [KZ-DIAG] +123549.484ms seq=572 cycle=24 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.800/D: [KZ-DIAG] +123550.381ms seq=573 cycle=24 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.800/D: [KZ-DIAG] +123551.197ms seq=574 cycle=24 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.800/D: [KZ-DIAG] +123552.155ms seq=575 cycle=24 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.800/D: [KZ-DIAG] +123565.689ms seq=576 cycle=24 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.800/D: [KZ-DIAG] +123581.840ms seq=577 cycle=24 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.801/D: [KZ-DIAG] +123584.613ms seq=578 cycle=24 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=34.222
+16:55:00.801/D: [KZ-DIAG] +123585.099ms seq=579 cycle=24 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.802/D: [KZ-DIAG] +123589.073ms seq=580 cycle=24 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.803/D: [KZ-DIAG] +123593.055ms seq=581 cycle=24 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.804/D: [KZ-DIAG] +123593.535ms seq=582 cycle=24 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.804/D: [KZ-DIAG] +123604.533ms seq=583 cycle=24 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.805/D: [KZ-DIAG] +123605.085ms seq=584 cycle=24 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.807/D: [KZ-DIAG] +123606.735ms seq=585 cycle=24 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=96 probeSuccesses=96 probeErrors=0 recordAttempts=581 recordSuccesses=581 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.808/D: [KZ-DIAG] +123613.962ms seq=586 cycle=24 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.809/D: [KZ-DIAG] +123618.401ms seq=587 cycle=24 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=34.222
+16:55:00.809/D: [KZ-DIAG] +123688.108ms seq=588 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.809/D: [KZ-DIAG] +124422.588ms seq=589 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.810/D: [KZ-DIAG] +124425.209ms seq=590 cycle=25 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=25 genMatch=true
+16:55:00.811/D: [KZ-DIAG] +124427.401ms seq=591 cycle=25 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.812/D: [KZ-DIAG] +124428.319ms seq=592 cycle=25 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.812/D: [KZ-DIAG] +124428.501ms seq=593 cycle=25 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.812/D: [KZ-DIAG] +124428.876ms seq=594 cycle=25 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.812/D: [KZ-DIAG] +124429.541ms seq=595 cycle=25 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.813/D: [KZ-DIAG] +124431.437ms seq=596 cycle=25 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.813/D: [KZ-DIAG] +124435.256ms seq=597 cycle=25 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.813/D: [KZ-DIAG] +124436.875ms seq=598 cycle=25 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.813/D: [KZ-DIAG] +124438.825ms seq=599 cycle=25 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.813/D: [KZ-DIAG] +124440.762ms seq=600 cycle=25 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.813/D: [KZ-DIAG] +124464.331ms seq=601 cycle=25 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.814/D: [KZ-DIAG] +124474.889ms seq=602 cycle=25 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.814/D: [KZ-DIAG] +124474.792ms seq=603 cycle=25 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.814/D: [KZ-DIAG] +124476.824ms seq=604 cycle=25 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=47.074
+16:55:00.814/D: [KZ-DIAG] +124477.405ms seq=605 cycle=25 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.814/D: [KZ-DIAG] +124477.817ms seq=606 cycle=25 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.814/D: [KZ-DIAG] +124478.674ms seq=607 cycle=25 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.815/D: [KZ-DIAG] +124479.989ms seq=608 cycle=25 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.815/D: [KZ-DIAG] +124481.286ms seq=609 cycle=25 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=100 probeSuccesses=100 probeErrors=0 recordAttempts=604 recordSuccesses=605 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.815/D: [KZ-DIAG] +124482.839ms seq=610 cycle=25 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.815/D: [KZ-DIAG] +124487.627ms seq=611 cycle=25 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=47.074
+16:55:00.815/D: [KZ-DIAG] +124524.664ms seq=612 cycle=-1 tid=2 name=main floating-window-focus-gain | hasFocus=true
+16:55:00.815/D: [KZ-DIAG] +124559.543ms seq=613 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.816/D: [KZ-DIAG] +125369.226ms seq=614 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.816/D: [KZ-DIAG] +125371.271ms seq=615 cycle=26 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=26 genMatch=true
+16:55:00.816/D: [KZ-DIAG] +125372.517ms seq=616 cycle=26 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.816/D: [KZ-DIAG] +125373.250ms seq=617 cycle=26 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.816/D: [KZ-DIAG] +125373.264ms seq=618 cycle=26 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.816/D: [KZ-DIAG] +125373.766ms seq=619 cycle=26 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.817/D: [KZ-DIAG] +125374.649ms seq=620 cycle=26 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.817/D: [KZ-DIAG] +125374.818ms seq=621 cycle=26 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.817/D: [KZ-DIAG] +125376.492ms seq=622 cycle=26 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.817/D: [KZ-DIAG] +125377.393ms seq=623 cycle=26 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.817/D: [KZ-DIAG] +125383.885ms seq=624 cycle=26 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.817/D: [KZ-DIAG] +125385.711ms seq=625 cycle=26 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.817/D: [KZ-DIAG] +125385.479ms seq=626 cycle=26 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.818/D: [KZ-DIAG] +125387.000ms seq=627 cycle=26 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=12.545
+16:55:00.818/D: [KZ-DIAG] +125389.733ms seq=628 cycle=26 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.818/D: [KZ-DIAG] +125409.981ms seq=629 cycle=26 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.818/D: [KZ-DIAG] +125413.922ms seq=630 cycle=26 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.818/D: [KZ-DIAG] +125416.988ms seq=631 cycle=26 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.818/D: [KZ-DIAG] +125419.967ms seq=632 cycle=26 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.819/D: [KZ-DIAG] +125421.541ms seq=633 cycle=26 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.819/D: [KZ-DIAG] +125423.218ms seq=634 cycle=26 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=104 probeSuccesses=104 probeErrors=0 recordAttempts=629 recordSuccesses=630 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.819/D: [KZ-DIAG] +125424.993ms seq=635 cycle=26 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.819/D: [KZ-DIAG] +125428.792ms seq=636 cycle=26 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=12.545
+16:55:00.819/D: [KZ-DIAG] +125492.255ms seq=637 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.819/D: [KZ-DIAG] +126632.454ms seq=638 cycle=-1 tid=2 name=main freeze-button-click | recovering=false locked=false busy=false lockTapBusy=false tapJobActive=false
+16:55:00.820/D: [KZ-DIAG] +126634.008ms seq=639 cycle=27 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-start | id=27 genMatch=true
+16:55:00.820/D: [KZ-DIAG] +126634.542ms seq=640 cycle=27 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-job-submit | tapGen=1
+16:55:00.820/D: [KZ-DIAG] +126635.127ms seq=641 cycle=27 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-submit | thread=cycle
+16:55:00.820/D: [KZ-DIAG] +126635.123ms seq=642 cycle=27 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-wake | jobActive=true jobGenMatch=true
+16:55:00.820/D: [KZ-DIAG] +126635.638ms seq=643 cycle=27 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-enter | x=72 y=30
+16:55:00.820/D: [KZ-DIAG] +126636.079ms seq=644 cycle=27 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-call-start | x=72 y=30 accessibility=true
+16:55:00.821/D: [KZ-DIAG] +126636.407ms seq=645 cycle=27 tid=2 name=main requestFocus-ui-enter | genMatch=true
+16:55:00.821/D: [KZ-DIAG] +126638.218ms seq=646 cycle=27 tid=2 name=main requestFocus-window-state-before | hasWindowFocus=false
+16:55:00.821/D: [KZ-DIAG] +126643.921ms seq=647 cycle=27 tid=2 name=main requestFocus-call-return | runOk=true
+16:55:00.821/D: [KZ-DIAG] +126645.735ms seq=648 cycle=27 tid=2 name=main requestFocus-window-state-after | hasWindowFocus=false
+16:55:00.821/D: [KZ-DIAG] +126646.821ms seq=649 cycle=27 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) requestFocus-wait-result | acquired=true runOk=true
+16:55:00.821/D: [KZ-DIAG] +126647.505ms seq=650 cycle=27 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) press-return | result=true
+16:55:00.821/D: [KZ-DIAG] +126648.229ms seq=651 cycle=27 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tapBlank-exit | durationMs=12.436
+16:55:00.822/D: [KZ-DIAG] +126648.582ms seq=652 cycle=27 tid=1025 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-0) tap-worker-result | tapOk=true currentGen=true
+16:55:00.822/D: [KZ-DIAG] +126668.664ms seq=653 cycle=27 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-submit | thread=cycle genMatch=true
+16:55:00.822/D: [KZ-DIAG] +126671.659ms seq=654 cycle=27 tid=2 name=main disableFocus-ui-enter | genMatch=true locked=false
+16:55:00.822/D: [KZ-DIAG] +126672.169ms seq=655 cycle=27 tid=2 name=main pre-disable-window-focus-state | known=true hasWindowFocus=false
+16:55:00.822/D: [KZ-DIAG] +126672.363ms seq=656 cycle=27 tid=2 name=main disableFocus-call-return | called=true
+16:55:00.822/D: [KZ-DIAG] +126672.678ms seq=657 cycle=27 tid=2 name=main disableFocus-window-state-after | hasWindowFocus=false
+16:55:00.823/D: [KZ-DIAG] +126674.779ms seq=658 cycle=27 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) disableFocus-wait-result | acquired=true runOk=true focusStateKnown=true focusConfirmed=false probeAttempts=108 probeSuccesses=108 probeErrors=0 recordAttempts=653 recordSuccesses=654 recordErrors=0 lastProbeState=0 lastRecordError=none
+16:55:00.823/D: [KZ-DIAG] +126677.723ms seq=659 cycle=27 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) tap-wait-result | tapWaitOk=true lastTapOk=true
+16:55:00.823/D: [KZ-DIAG] +126686.320ms seq=660 cycle=27 tid=1026 name=ScriptThread-4[/storage/emulated/0/脚本/pcr_kazhen_v29.4_焦点状态核验诊断版_v4_计数器修正版.js] (Spawn-1) cycle-end | cycleOk=false reason=disable-focus-failed exiting=false genMatch=true lastTapOk=true lastTapMs=12.436
+16:55:00.823/D: [KZ-DIAG] +126741.376ms seq=661 cycle=-1 tid=2 name=main floating-window-focus-loss | hasFocus=false
+16:55:00.823/D: [KZ-DIAG] +248338.014ms seq=662 cycle=-1 tid=2 name=main manual-diagnostic-dump | cycle=27 count=0
+16:55:00.823/D: ========== 卡帧焦点诊断结束 ==========
