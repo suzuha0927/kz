@@ -1,0 +1,1320 @@
+// ============================================================
+//  PCR 卡帧小工具 v31（整理版，AutoJs6）
+//
+//  功能说明：
+//   · 战斗中点「卡帧」：先点暂停框外的空白处关掉暂停页，
+//     再让游戏短暂失焦，使游戏每次只往前走一小步。
+//   · 「卡画面」：点一下锁定（关暂停页并持续保持失焦），
+//     再点一下解锁；锁定时按钮变为暖色底 + 播放键图标。
+//   · 轻点左侧「≡」：面板透明度降一档（1.0 → 0.7 → 0.45 → 0.25 → 1.0）。
+//   · 长按「≡」：弹出菜单，「调」修改参数，「退出」结束脚本。
+//   · 按住「≡」拖动：移动面板位置。
+//   · 按钮右下角的小数字是使用次数，长按对应按钮可清零。
+//
+//  图标含义：卡帧 = 胶片格加箭头（走一格）；卡画面 = 雪花（冻结画面，
+//            锁定后变成播放键）；调 = 滑杆；退出 = 电源。
+//
+//  注意：
+//   · Android 不是实时系统，固定毫秒数不能绝对保证帧数。
+//   · 正式使用时请保持 DEBUG = false（日志窗本身会增加抖动）。
+// ============================================================
+
+// ============================================================
+// 可调参数（可在菜单「调」里修改并持久化）
+// ============================================================
+var HOLD_MS = 20;     // 失焦保持毫秒数（范围 5~1000）
+var OVERLAP_MS = 0;   // 点击与失焦的先后（范围 -1~500）
+                      //   0  = 点击和失焦几乎同时（默认）
+                      //  -1  = 点击完成后再失焦
+                      //  >0  = 点击开始后，再等这么多毫秒失焦
+var TAP_X = 0.03;     // 关暂停页的点击位置：屏幕宽度比例（0~1）
+var TOP_MARGIN = 30;  // 关暂停页的点击位置：离屏幕顶部的像素数
+var ALPHAS = [1.0, 0.7, 0.45, 0.25];  // 「≡」轻点循环的透明度档位
+var DEBUG = false;    // true = 弹日志窗并输出耗时统计（会增加抖动）
+var SLOW_MS = 40;     // DEBUG 时：整轮超过这个毫秒数就输出完整时间线
+
+// ============================================================
+// 固定常量
+// ============================================================
+var HOLD_MIN = 5, HOLD_MAX = 1000;          // HOLD_MS 合法范围
+var OVERLAP_MIN = -1, OVERLAP_MAX = 500;    // OVERLAP_MS 合法范围
+var UI_WAIT_MS = 50;       // 等界面线程执行焦点操作的上限
+var TAP_WAIT_MS = 1000;    // 等点击线程「开始」和「结束」的上限
+var WATCHDOG_MS = 3000;    // 一轮卡帧超过此时长判为卡死并重启线程
+var LOCK_FOCUS_WARN_MS = 1000;  // 卡画面焦点请求超过此时长输出警告
+var ACTION_DOWN = 0, ACTION_UP = 1, ACTION_MOVE = 2, ACTION_CANCEL = 3;
+var TAP_MS = 300;              // 「≡」轻点：按下到抬起不超过此时长
+var LONG_PRESS_MS = 400;       // 「≡」按住此时长后弹出菜单
+var MENU_AUTO_CLOSE_MS = 4000; // 菜单无操作自动收起时间
+var TAP_PANEL_MARGIN = 30;     // 点击点与面板的避让边距（像素）
+
+// ============================================================
+// 运行状态（脚本内共享，多线程读写）
+// ============================================================
+var alphaIdx = 0;         // 当前透明度档位下标
+var locked = false;       // 「卡画面」是否处于锁定
+var lockRunGen = 0;       // 卡画面锁定循环编号，用于作废旧请求
+var lockWorker = null;    // 卡画面专用串行线程
+var exiting = false;      // 正在退出：工作线程应尽快收工
+var stopping = false;     // 用户已点退出：所有 safe 回调立即失效
+var count = 0;            // 卡帧成功次数
+var lockCount = 0;        // 卡画面使用次数
+var lastJump = 0;         // 上次跳转无障碍设置的时间
+
+// ============================================================
+// 悬浮窗权限
+// ============================================================
+var canDraw = true;
+try {
+  canDraw = android.provider.Settings.canDrawOverlays(context);
+} catch (e) {}
+if (!canDraw) {
+  app.startActivity({
+    action: "android.settings.action.MANAGE_OVERLAY_PERMISSION",
+    data: "package:" + context.getPackageName()
+  });
+  toast("请先开启悬浮窗权限，开启后重新运行脚本");
+  exit();
+}
+
+// ============================================================
+// 读取已保存的设置（全部带范围校验，不合法的值回退默认）
+// ============================================================
+var store = null;
+try {
+  store = storages.create("pcr_kazhen");
+
+  var savedAlpha = store.get("alphaIdx", 0);
+  if (typeof savedAlpha === "number" && savedAlpha >= 0 && savedAlpha < ALPHAS.length) {
+    alphaIdx = savedAlpha;
+  }
+
+  var savedHold = store.get("HOLD_MS", HOLD_MS);
+  if (typeof savedHold === "number" && savedHold >= HOLD_MIN && savedHold <= HOLD_MAX) {
+    HOLD_MS = savedHold;
+  }
+
+  var savedOverlap = store.get("OVERLAP_MS", OVERLAP_MS);
+  if (typeof savedOverlap === "number" && savedOverlap >= OVERLAP_MIN && savedOverlap <= OVERLAP_MAX) {
+    OVERLAP_MS = savedOverlap;
+  }
+
+  var savedTapX = store.get("TAP_X", TAP_X);
+  if (typeof savedTapX === "number" && savedTapX >= 0 && savedTapX <= 1) {
+    TAP_X = savedTapX;
+  }
+
+  var savedTopMargin = store.get("TOP_MARGIN", TOP_MARGIN);
+  if (typeof savedTopMargin === "number" && savedTopMargin >= 0) {
+    TOP_MARGIN = savedTopMargin;
+  }
+} catch (e) {}
+
+// ============================================================
+// 屏幕与布局
+// ============================================================
+var density = context.getResources().getDisplayMetrics().density;
+
+function dp(v) {
+  return v * density;
+}
+
+// 取横屏下的逻辑尺寸（W 为长边）。注意 getRealSize 在 API 30+ 已弃用，
+// 但至今仍返回完整物理尺寸；个别机型如有异常可改用 WindowMetrics。
+function getLandscapeSize() {
+  var size = new android.graphics.Point();
+  context.getSystemService(android.content.Context.WINDOW_SERVICE)
+    .getDefaultDisplay().getRealSize(size);
+  return {
+    W: Math.max(size.x, size.y),
+    H: Math.min(size.x, size.y)
+  };
+}
+
+var xml = [
+  "<horizontal id='root' padding='4' gravity='center_vertical'>",
+  "<text id='drag' text='≡' w='26dp' h='44dp' margin='2' gravity='center' textColor='#D9588F' textSize='20sp' textStyle='bold'/>",
+  "<text id='freeze' text='' w='58dp' h='44dp' margin='2' gravity='bottom|right' paddingRight='6dp' paddingBottom='2dp' textColor='#FFFFFF' textSize='10sp' textStyle='bold'/>",
+  "<text id='lock' text='' w='68dp' h='44dp' margin='2' gravity='bottom|right' paddingRight='6dp' paddingBottom='2dp' textColor='#FFFFFF' textSize='10sp' textStyle='bold'/>",
+  "</horizontal>"
+].join("");
+
+var w = floaty.window(xml);
+var sz0 = getLandscapeSize();
+w.setPosition(40, sz0.H * 0.6);
+
+// ============================================================
+// 配色（粉蓝糖果）
+// ============================================================
+// 圆角背景：可选上下渐变（color2）和描边（stroke）；渐变创建失败时退回纯色
+function makeShape(color, r, color2, stroke) {
+  var gd = null;
+  if (color2) {
+    try {
+      gd = new android.graphics.drawable.GradientDrawable(
+        android.graphics.drawable.GradientDrawable.Orientation.TOP_BOTTOM,
+        [android.graphics.Color.parseColor(color), android.graphics.Color.parseColor(color2)]);
+    } catch (e) {
+      gd = null;
+    }
+  }
+  if (!gd) {
+    gd = new android.graphics.drawable.GradientDrawable();
+    gd.setColor(android.graphics.Color.parseColor(color));
+  }
+  gd.setCornerRadius(dp(r));
+  if (stroke) {
+    try { gd.setStroke(Math.round(dp(1.5)), android.graphics.Color.parseColor(stroke)); } catch (e) {}
+  }
+  return gd;
+}
+
+var bgRoot = makeShape("#F5FFF7FB", 16, null, "#FFB8D4");
+var bgDrag = makeShape("#FFE3EE", 11, null, null);
+
+// ============================================================
+// 图标（运行时用 Canvas 画，不依赖图片文件）
+// 每个图标按 24x24 的格子设计：白色圆角线条 + 半透明填充 + 一层淡淡的
+// 影子，旁边点缀小星星。全部画成功才启用图标，否则退回文字按钮。
+// ============================================================
+var iconsOk = false;
+
+function argb(hex) {
+  return android.graphics.Color.parseColor(hex);
+}
+
+function newPaint(style, colorHex, width) {
+  var p = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
+  p.setStyle(style);
+  p.setColor(argb(colorHex));
+  if (width) {
+    p.setStrokeWidth(width);
+    p.setStrokeCap(android.graphics.Paint.Cap.ROUND);
+    p.setStrokeJoin(android.graphics.Paint.Join.ROUND);
+  }
+  return p;
+}
+
+// 四角小星星（四角星形 path）
+function drawSparkle(cv, cx, cy, r, colorHex) {
+  var k = r * 0.3;
+  var path = new android.graphics.Path();
+  path.moveTo(cx, cy - r);
+  path.lineTo(cx + k, cy - k);
+  path.lineTo(cx + r, cy);
+  path.lineTo(cx + k, cy + k);
+  path.lineTo(cx, cy + r);
+  path.lineTo(cx - k, cy + k);
+  path.lineTo(cx - r, cy);
+  path.lineTo(cx - k, cy - k);
+  path.close();
+  cv.drawPath(path, newPaint(android.graphics.Paint.Style.FILL, colorHex, 0));
+}
+
+// 在 24x24 的格子里画图标主体：film 胶片格加箭头 / snow 雪花 /
+// play 播放 / sliders 滑杆 / power 电源
+function drawIconParts(cv, name, mainHex, fillHex, knobHex) {
+  var stroke = newPaint(android.graphics.Paint.Style.STROKE, mainHex, 2.2);
+  var fill = newPaint(android.graphics.Paint.Style.FILL, fillHex, 0);
+  var knob = newPaint(android.graphics.Paint.Style.FILL, knobHex, 0);
+  var path = new android.graphics.Path();
+
+  if (name === "film") {
+    var rr = new android.graphics.RectF(3.2, 6, 14.6, 18);
+    cv.drawRoundRect(rr, 2.4, 2.4, fill);
+    cv.drawRoundRect(rr, 2.4, 2.4, stroke);
+    path.moveTo(17.4, 12);
+    path.lineTo(21.2, 12);
+    path.moveTo(19.1, 9.7);
+    path.lineTo(21.4, 12);
+    path.lineTo(19.1, 14.3);
+    cv.drawPath(path, stroke);
+  } else if (name === "snow") {
+    for (var i = 0; i < 6; i++) {
+      var a = (90 + 60 * i) * Math.PI / 180;
+      path.moveTo(12, 12);
+      path.lineTo(12 + 8.6 * Math.cos(a), 12 - 8.6 * Math.sin(a));
+      var bx = 12 + 5.6 * Math.cos(a);
+      var by = 12 - 5.6 * Math.sin(a);
+      for (var sg = -1; sg <= 1; sg += 2) {
+        var b = a + sg * 48 * Math.PI / 180;
+        path.moveTo(bx, by);
+        path.lineTo(bx + 2.8 * Math.cos(b), by - 2.8 * Math.sin(b));
+      }
+    }
+    cv.drawPath(path, stroke);
+  } else if (name === "play") {
+    path.moveTo(8, 5.8);
+    path.lineTo(18.6, 12);
+    path.lineTo(8, 18.2);
+    path.close();
+    cv.drawPath(path, fill);
+    cv.drawPath(path, stroke);
+  } else if (name === "sliders") {
+    path.moveTo(3.8, 8);
+    path.lineTo(20.2, 8);
+    path.moveTo(3.8, 16);
+    path.lineTo(20.2, 16);
+    cv.drawPath(path, stroke);
+    cv.drawCircle(9, 8, 2.8, knob);
+    cv.drawCircle(15.2, 16, 2.8, knob);
+  } else if (name === "power") {
+    path.addArc(new android.graphics.RectF(4.4, 4.9, 19.6, 20.1), -48, 276);
+    path.moveTo(12, 3.4);
+    path.lineTo(12, 11.4);
+    cv.drawPath(path, stroke);
+  }
+}
+
+// 把图标画在以 (cx, cy) 为中心、边长 sizePx 的方块里（含一层下偏移影子）
+function drawIcon(cv, name, cx, cy, sizePx) {
+  var sc = sizePx / 24;
+  cv.save();
+  cv.translate(cx - sizePx / 2, cy - sizePx / 2);
+  cv.scale(sc, sc);
+  cv.save();
+  cv.translate(0, 0.9);   // 先画偏下的深色半透明影子，白图标在浅底上也清晰
+  drawIconParts(cv, name, "#40000000", "#00000000", "#40000000");
+  cv.restore();
+  drawIconParts(cv, name, "#FFFFFF", "#4DFFFFFF", "#FFF3A8");
+  cv.restore();
+}
+
+// 一个带图标的按钮 / 圆形气泡背景：渐变底 + 白色描边 + 小星星 + 图标
+function makeIconDrawable(wDp, hDp, rDp, c1, c2, iconName, sparkHex, bubble) {
+  var wPx = Math.round(dp(wDp));
+  var hPx = Math.round(dp(hDp));
+  var bmp = android.graphics.Bitmap.createBitmap(wPx, hPx, android.graphics.Bitmap.Config.ARGB_8888);
+  var cv = new android.graphics.Canvas(bmp);
+  var base = makeShape(c1, rDp, c2, "#FFFFFF");
+  base.setBounds(0, 0, wPx, hPx);
+  base.draw(cv);
+  if (bubble) {
+    drawSparkle(cv, wPx - dp(11), dp(11), dp(3.4), sparkHex);
+    drawSparkle(cv, wPx - dp(6.5), dp(19), dp(1.8), sparkHex);
+  } else {
+    drawSparkle(cv, wPx - dp(10), dp(10), dp(4.4), sparkHex);
+    drawSparkle(cv, wPx - dp(5.5), dp(19.5), dp(1.9), sparkHex);
+    drawSparkle(cv, dp(6.5), hPx - dp(8), dp(1.8), sparkHex);
+  }
+  drawIcon(cv, iconName, wPx / 2, hPx / 2, dp(bubble ? 26 : 28));
+  return new android.graphics.drawable.BitmapDrawable(context.getResources(), bmp);
+}
+
+// 预渲染全部图标；任何一步失败都整体退回文字按钮，保证功能可用
+var bgFreeze, bgFreezeDown, bgLock, bgLockOn, bubbleTune, bubbleQuit;
+try {
+  bgFreeze = makeIconDrawable(58, 44, 11, "#FF8DBB", "#E8498C", "film", "#FFF3A8", false);
+  bgFreezeDown = makeIconDrawable(58, 44, 11, "#E8498C", "#C42F75", "film", "#FFF3A8", false);
+  bgLock = makeIconDrawable(68, 44, 11, "#6EE6DD", "#2BB9C6", "snow", "#FFF3A8", false);
+  bgLockOn = makeIconDrawable(68, 44, 11, "#FFD86B", "#FF9F43", "play", "#FFFDE0", false);
+  bubbleTune = makeIconDrawable(46, 46, 23, "#B7A0FF", "#8465E6", "sliders", "#FFF3A8", true);
+  bubbleQuit = makeIconDrawable(46, 46, 23, "#FF9AA2", "#F0506E", "power", "#FFF3A8", true);
+  iconsOk = true;
+} catch (e) {
+  console.error("图标绘制失败，退回文字按钮: " + e);
+  bgFreeze = makeShape("#FF8DBB", 11, "#E8498C", "#FFFFFF");
+  bgFreezeDown = makeShape("#E8498C", 11, "#C42F75", "#FFFFFF");
+  bgLock = makeShape("#6EE6DD", 11, "#2BB9C6", "#FFFFFF");
+  bgLockOn = makeShape("#FFD86B", 11, "#FF9F43", "#FFFFFF");
+  bubbleTune = makeShape("#B7A0FF", 23, "#8465E6", "#FFFFFF");
+  bubbleQuit = makeShape("#FF9AA2", 23, "#F0506E", "#FFFFFF");
+}
+
+// ============================================================
+// 面板显示
+// ============================================================
+function applyAlpha() {
+  ui.run(function () {
+    try { w.root.setAlpha(ALPHAS[alphaIdx]); } catch (e) { console.error("setAlpha: " + e); }
+  });
+}
+
+ui.run(function () {
+  w.root.setBackground(bgRoot);
+  w.drag.setBackground(bgDrag);
+  w.freeze.setBackground(bgFreeze);
+  w.lock.setBackground(bgLock);
+  try {
+    // 右下角次数的小阴影，放在任何底色上都看得清
+    var sh = android.graphics.Color.parseColor("#99000000");
+    w.freeze.setShadowLayer(dp(1.5), 0, dp(0.8), sh);
+    w.lock.setShadowLayer(dp(1.5), 0, dp(0.8), sh);
+  } catch (e) {}
+  if (!iconsOk) {
+    // 图标不可用：按钮改回居中文字
+    try {
+      w.freeze.setGravity(android.view.Gravity.CENTER);
+      w.lock.setGravity(android.view.Gravity.CENTER);
+      w.freeze.setPadding(0, 0, 0, 0);
+      w.lock.setPadding(0, 0, 0, 0);
+      w.freeze.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 15);
+      w.lock.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 15);
+    } catch (e) {}
+    w.freeze.setText("卡帧");
+    w.lock.setText("卡画面");
+  }
+});
+applyAlpha();
+
+// 点「≡」调透明度：每点一下降一档（1.0 → 0.7 → 0.45 → 0.25 → 1.0）
+function cycleAlpha() {
+  alphaIdx = (alphaIdx + 1) % ALPHAS.length;
+  applyAlpha();
+  try { if (store) store.put("alphaIdx", alphaIdx); } catch (e) {}
+}
+
+// 更新「卡画面」按钮外观：锁定时换暖色底 + 播放键；右下角显示使用次数；
+// 图标没画成功时退回文字。label 传「解锁」表示当前处于锁定态。
+function setLockLabel(label) {
+  var isLocked = (label === "解锁");
+  ui.run(function () {
+    try {
+      if (iconsOk) {
+        w.lock.setBackground(isLocked ? bgLockOn : bgLock);
+        w.lock.setText(lockCount > 0 ? "" + lockCount : "");
+      } else {
+        w.lock.setText(lockCount > 0 ? label + " " + lockCount : label);
+      }
+    } catch (e) {}
+  });
+}
+
+// ============================================================
+// 焦点控制（原理：让悬浮窗抢占/释放焦点，游戏随之失焦/重获焦点）
+// ============================================================
+// 异步还焦点（不等待结果），用于出错兜底
+function focusOff() {
+  ui.run(function () {
+    try { w.disableFocus(); } catch (e) { console.error("disableFocus: " + e); }
+  });
+}
+
+// 卡帧循环专用：在界面线程请求焦点，并等它真正执行完（最多 UI_WAIT_MS）。
+// 返回 true 表示焦点确实已请求成功。
+function focusOnForCycle(myGen) {
+  if (exiting || myGen !== gen) return false;
+  if (DEBUG) mark("onReq");
+  var s = new java.util.concurrent.Semaphore(0);
+  var runOk = false;
+  try {
+    ui.run(function () {
+      try {
+        if (exiting || myGen !== gen) return;
+        if (DEBUG) mark("onRun");
+        w.requestFocus();
+        runOk = true;
+        if (DEBUG) mark("onDone");
+      } catch (e) {
+        console.error("focusOn UI 异常: " + e);
+      } finally {
+        s.release();
+      }
+    });
+  } catch (e) {
+    console.error("提交 requestFocus 失败: " + e);
+    return false;
+  }
+  var acquired = false;
+  try {
+    acquired = s.tryAcquire(UI_WAIT_MS, java.util.concurrent.TimeUnit.MILLISECONDS);
+  } catch (e) {
+    if (!exiting) console.error("等待 requestFocus 中断: " + e);
+  }
+  if (!acquired) console.warn("requestFocus UI 执行超时 " + UI_WAIT_MS + "ms，本轮判为无效");
+  return acquired && runOk;
+}
+
+// 卡帧循环专用：在界面线程释放焦点，并等它真正执行完（最多 UI_WAIT_MS）。
+// 返回 true 表示释放确实已执行。
+function focusOffForCycle(myGen) {
+  if (DEBUG) mark("offReq");
+  var s = new java.util.concurrent.Semaphore(0);
+  var runOk = false;
+  try {
+    ui.run(function () {
+      try {
+        if (myGen !== gen && !exiting) return;
+        if (DEBUG) mark("offRun");
+        if (!locked) w.disableFocus();
+        runOk = true;
+        if (DEBUG) mark("offDone");
+      } catch (e) {
+        console.error("focusOff UI 异常: " + e);
+      } finally {
+        s.release();
+      }
+    });
+  } catch (e) {
+    console.error("提交 disableFocus 失败: " + e);
+    return false;
+  }
+  var acquired = false;
+  try {
+    acquired = s.tryAcquire(UI_WAIT_MS, java.util.concurrent.TimeUnit.MILLISECONDS);
+  } catch (e) {
+    if (!exiting) console.error("等待 disableFocus 中断: " + e);
+  }
+  if (!acquired) console.warn("disableFocus UI 执行超时 " + UI_WAIT_MS + "ms，本轮判为无效");
+  return acquired && runOk;
+}
+
+// 「卡画面」专用：提交一个焦点请求，并等待 UI 线程实际执行完毕，避免请求
+// 积压。不放弃仍在队列中的请求；分段等待，解锁/退出时可打断。
+// 返回 true 表示本次焦点确实抢到了。
+function focusOnIfLocked(myLockGen) {
+  var s = new java.util.concurrent.Semaphore(0);
+  var completed = false;
+  var succeeded = false;
+  var timedOut = false;
+  var waitStart = java.lang.System.nanoTime();
+
+  ui.run(function () {
+    try {
+      if (!exiting && locked && myLockGen === lockRunGen) {
+        w.requestFocus();
+        succeeded = true;
+      }
+    } catch (e) {
+      console.error("requestFocus: " + e);
+    } finally {
+      completed = true;
+      try { s.release(); } catch (e) {}
+    }
+  });
+
+  while (!exiting && locked && myLockGen === lockRunGen) {
+    try {
+      if (s.tryAcquire(100, java.util.concurrent.TimeUnit.MILLISECONDS)) break;
+      if (!timedOut && java.lang.System.nanoTime() - waitStart >= LOCK_FOCUS_WARN_MS * 1000000) {
+        timedOut = true;
+        console.warn("卡画面焦点请求等待超过 " + LOCK_FOCUS_WARN_MS + "ms，继续等待同一请求");
+      }
+    } catch (e) {
+      return false;
+    }
+  }
+  return completed && succeeded;
+}
+
+// ============================================================
+// 点击暂停框外的空白处
+// ============================================================
+// 提高当前线程优先级，让点击和焦点操作尽量准时（失败也没关系）
+function boost() {
+  try {
+    android.os.Process.setThreadPriority(android.os.Process.THREAD_PRIORITY_URGENT_DISPLAY);
+  } catch (e) {}
+}
+
+// 点击位置：提前算好，卡帧时不再现算；正好压在自己的面板上时，改点屏幕底部
+var tapX = 0;
+var tapY = TOP_MARGIN;
+
+function refreshTapPoint() {
+  try {
+    var s = getLandscapeSize();
+    var x = s.W * TAP_X;
+    var y = TOP_MARGIN;
+    var px = w.getX(), py = w.getY();
+    var pw = w.getWidth(), ph = w.getHeight();
+    if (x > px - TAP_PANEL_MARGIN && x < px + pw + TAP_PANEL_MARGIN &&
+        y > py - TAP_PANEL_MARGIN && y < py + ph + TAP_PANEL_MARGIN) {
+      y = s.H - 10;
+    }
+    tapX = x;
+    tapY = y;
+  } catch (e) {
+    console.error("计算点击位置失败: " + e);
+  }
+}
+refreshTapPoint();
+setTimeout(refreshTapPoint, 800);   // 悬浮窗完成布局后再校准一次
+
+// 点击一次。返回 true 表示点击已发出且 press 未报告失败。
+var lastTapMs = 0;
+var lastTapOk = false;
+
+function tapBlank() {
+  if (DEBUG) lastTapMs = 0;
+  lastTapOk = false;
+  var t0 = DEBUG ? java.lang.System.nanoTime() : 0;
+
+  try {
+    if (!auto.service) {
+      console.warn("无障碍服务已断开，本轮未点击");
+      return false;
+    }
+    if (DEBUG) mark("tapStart");
+    // press 返回 false 视为点击失败；返回 undefined 的旧版本按成功处理
+    lastTapOk = (press(tapX, tapY, 1) !== false);
+    if (DEBUG) mark("tapEnd");
+    return lastTapOk;
+  } catch (e) {
+    console.error("点击失败: " + e);
+    return false;
+  } finally {
+    if (DEBUG) lastTapMs = (java.lang.System.nanoTime() - t0) / 1e6;
+  }
+}
+
+// ============================================================
+// 诊断统计与时间线（仅 DEBUG = true 时使用）
+// ============================================================
+// 每 50 次输出一行统计
+var st = { n: 0, tapSum: 0, tapMax: 0, totSum: 0, totMax: 0, slow: 0 };
+
+function record(tapMs, totMs) {
+  st.n++;
+  st.tapSum += tapMs;
+  st.totSum += totMs;
+  if (tapMs > st.tapMax) st.tapMax = tapMs;
+  if (totMs > st.totMax) st.totMax = totMs;
+  if (tapMs > 30) st.slow++;
+  if (st.n >= 50) {
+    console.log("近50次：点击耗时 平均" + Math.round(st.tapSum / st.n) + "ms 最大" + st.tapMax +
+      "ms，超过30ms的有" + st.slow + "次；整轮 平均" + Math.round(st.totSum / st.n) +
+      "ms 最大" + st.totMax + "ms");
+    st = { n: 0, tapSum: 0, tapMax: 0, totSum: 0, totMax: 0, slow: 0 };
+  }
+}
+
+// 逐步时间线：纳秒计时，输出时换算成「相对本轮开始」的毫秒数
+var tl = null;
+
+function mark(k) {
+  if (tl) tl[k] = java.lang.System.nanoTime();
+}
+
+function relMs(k) {
+  if (!tl || tl[k] === undefined) return "-";
+  return ((tl[k] - tl.t0) / 1e6).toFixed(1);
+}
+
+// 输出一轮的完整时间线，并给出两条常见告警：
+//  1) 点击返回晚于失焦 —— HOLD_MS/OVERLAP_MS 偏小或 UI 忙
+//  2) 焦点生效晚于点击返回 —— OVERLAP_MS 偏小或 UI 忙
+function printTimeline(n, totMs) {
+  var extra = "";
+  if (tl) {
+    if (tl.tapEnd !== undefined && tl.offRun !== undefined && tl.tapEnd > tl.offRun) {
+      extra += " ｜ ⚠点击返回晚于失焦（HOLD_MS/OVERLAP_MS 偏小或 UI 忙）";
+    } else if (tl.onRun !== undefined && tl.tapEnd !== undefined && tl.onRun > tl.tapEnd) {
+      extra += " ｜ ⚠焦点生效晚于点击返回（OVERLAP_MS 偏小或 UI 忙）";
+    }
+    if (tl.tapFire !== undefined && tl.tapStart !== undefined) {
+      extra += " ｜ 点击线程唤醒" + ((tl.tapStart - tl.tapFire) / 1e6).toFixed(1) + "ms";
+    }
+  }
+  console.log("第" + n + "次 整轮" + totMs + "ms ｜ 点击 发起" + relMs("tapStart") + " 返回" + relMs("tapEnd") +
+    " ｜ 请求焦点 调用" + relMs("onReq") + " UI执行" + relMs("onRun") + " 完成" + relMs("onDone") +
+    " ｜ 释放焦点 调用" + relMs("offReq") + " UI执行" + relMs("offRun") + " 完成" + relMs("offDone") +
+    " ｜ 等到点击线程结束" + relMs("tapJoin") + extra);
+}
+
+// ============================================================
+// 点击线程（OVERLAP_MS >= 0 时与焦点操作并行）
+// ============================================================
+var tapSem = new java.util.concurrent.Semaphore(0);
+var tapDone = new java.util.concurrent.Semaphore(0);
+var tapGen = 0;            // 点击线程代际：重启后旧线程立即失效
+var tapWorker = null;
+var tapJobActive = false;  // 是否有一轮点击任务待执行/执行中
+var tapJobGen = 0;         // 当前点击任务所属代际
+
+function startTapWorker() {
+  var myGen = ++tapGen;
+  tapJobActive = false;
+  tapWorker = threads.start(function () {
+    boost();
+    while (!exiting && myGen === tapGen) {
+      try {
+        tapSem.acquire();
+        if (exiting || myGen !== tapGen) break;
+        tapSem.drainPermits();
+        if (!tapJobActive || tapJobGen !== myGen) continue;
+        tapJobActive = false;
+        tapBlank();
+        if (!exiting && myGen === tapGen) tapDone.release();
+      } catch (err) {
+        var je = err && err.javaException;
+        if (exiting || (je && je instanceof java.lang.InterruptedException)) break;
+        console.error("点击线程出错: " + err);
+        // 旧点击线程不能清除新一代任务的状态或完成信号，
+        // 但要唤醒本轮等待者（lastTapOk 为 false，轮次判无效）。
+        if (myGen === tapGen && tapJobGen === myGen) {
+          tapJobActive = false;
+          if (!exiting) tapDone.release();
+        }
+      }
+    }
+  });
+}
+startTapWorker();
+
+// ============================================================
+// 一轮卡帧：关暂停页 → 失焦 → 还焦点。返回 true 表示本轮完整完成
+// ============================================================
+function doCycle(myGen) {
+  var t0c = DEBUG ? java.lang.System.nanoTime() : 0;
+  // 固定本轮参数：执行途中调参，只从下一轮开始生效
+  var holdMs = HOLD_MS;
+  var overlapMs = OVERLAP_MS;
+  if (DEBUG) tl = { t0: t0c };
+  var cycleOk = true;
+  if (DEBUG) lastTapMs = 0;
+  lastTapOk = false;
+  if (exiting || myGen !== gen) return false;
+
+  if (overlapMs >= 0) {
+    // 并行模式：点击交给点击线程，本线程同时推进焦点时序
+    tapDone.drainPermits();
+    tapSem.drainPermits();
+    tapJobGen = tapGen;
+    tapJobActive = true;
+    if (DEBUG) mark("tapFire");
+    tapSem.release();
+
+    // 不等待点击线程返回启动信号，立即并行申请焦点
+    if (DEBUG) mark("tapLaunch");
+    if (overlapMs > 0) sleep(overlapMs);
+    if (exiting || myGen !== gen) return false;
+
+    var onOk = focusOnForCycle(myGen);
+    if (!onOk) cycleOk = false;
+    if (onOk) sleep(holdMs);
+    if (!focusOffForCycle(myGen)) cycleOk = false;
+
+    // 等点击线程结束，避免下一轮与本轮点击交叠
+    var tapWaitOk = false;
+    try {
+      tapWaitOk = tapDone.tryAcquire(TAP_WAIT_MS, java.util.concurrent.TimeUnit.MILLISECONDS);
+    } catch (e) {
+      if (!exiting) console.error("等待点击线程失败: " + e);
+    }
+    if (DEBUG) mark("tapJoin");
+    if (!tapWaitOk) {
+      cycleOk = false;
+      tapJobActive = false;
+      if (!exiting && myGen === gen) {
+        console.warn("点击线程等待超过 " + TAP_WAIT_MS + "ms，本轮判为无效");
+      }
+    }
+    if (!lastTapOk) cycleOk = false;
+  } else {
+    // 串行模式：点击彻底结束后再失焦
+    if (!tapBlank()) return false;
+    if (exiting || myGen !== gen) return false;
+    var directOnOk = focusOnForCycle(myGen);
+    if (directOnOk) sleep(holdMs);
+    var directOffOk = focusOffForCycle(myGen);
+    cycleOk = directOnOk && directOffOk;
+  }
+
+  if (DEBUG && !exiting && myGen === gen && tl) {
+    var roundMs = (java.lang.System.nanoTime() - tl.t0) / 1e6;
+    record(lastTapMs, (java.lang.System.nanoTime() - t0c) / 1e6);
+    var n = count + 1;
+    if (n <= 5 || roundMs > SLOW_MS || lastTapMs > 30) printTimeline(n, roundMs.toFixed(1));
+  }
+  return cycleOk;
+}
+
+// ============================================================
+// 主工作线程：点击「卡帧」只是放一个信号，真正执行在这里串行进行
+// ============================================================
+var sem = new java.util.concurrent.Semaphore(0);
+var gen = 0;               // 主线程代际：监视器重启后旧线程立即失效
+var cycleStart = 0;        // 本轮卡帧开始时间（纳秒），0 表示空闲
+var worker = null;
+var busy = false;          // 一轮卡帧进行中，忽略新的卡帧请求
+var recovering = false;    // 监视器重建线程期间，封锁卡帧入口
+var lockTapBusy = false;   // 卡画面启动点击期间，禁止另一路点击并发
+var lockTapStart = 0;      // 本次启动点击的开始时间（纳秒），供监视器判断是否卡住
+var lockTapGen = 0;        // 启动点击编号：被监视器复位后，旧线程不会误清新状态
+
+// 统一失效恢复时的信号清理。只在旧任务已被 generation 作废后调用。
+function drainCycleSignals() {
+  try { sem.drainPermits(); } catch (e) {}
+  try { tapSem.drainPermits(); } catch (e) {}
+  try { tapDone.drainPermits(); } catch (e) {}
+  tapJobActive = false;
+}
+
+function startWorker() {
+  var myGen = ++gen;
+  worker = threads.start(function () {
+    boost();
+    while (!exiting && myGen === gen) {
+      try {
+        sem.acquire();
+        if (exiting) break;
+        if (myGen !== gen) {
+          // 旧代线程已失效，不把它拿到的唤醒许可转交给新线程
+          break;
+        }
+        sem.drainPermits();
+        if (!locked) {
+          var cycleOk = false;
+          cycleStart = java.lang.System.nanoTime();
+          try {
+            cycleOk = doCycle(myGen);
+          } finally {
+            if (myGen === gen) cycleStart = 0;
+          }
+          if (exiting || myGen !== gen) break;
+          if (cycleOk) {
+            count++;
+            ui.run(function () {
+              if (!exiting) w.freeze.setText("" + count);
+            });
+          } else {
+            console.warn("本轮未完整完成，不计入成功次数");
+            focusOff();
+          }
+        }
+        sem.drainPermits();
+        if (myGen === gen) busy = false;
+      } catch (err) {
+        var je = err && err.javaException;
+        if (exiting || (je && je instanceof java.lang.InterruptedException)) break;
+        console.error("卡帧出错: " + err);
+        if (myGen === gen) {
+          cycleStart = 0;
+          // 异常退出本轮后，先清除主线程残留唤醒许可，再开放下一次点击
+          try { sem.drainPermits(); } catch (e) {}
+          busy = false;
+        }
+        if (myGen === gen || exiting) focusOff();
+      }
+    }
+  });
+}
+startWorker();
+
+// ============================================================
+// 事件回调
+// ============================================================
+// 回调统一包一层：任何意外错误只写日志，不会让脚本中断
+function safe(name, fn) {
+  return function () {
+    if (stopping || exiting) return;   // 已退出：所有事件回调直接失效
+    try {
+      return fn.apply(this, arguments);
+    } catch (e) {
+      console.error(name + " 出错: " + e);
+    }
+  };
+}
+
+// 「卡帧」按下时的视觉反馈（松手/取消恢复原背景）
+w.freeze.setOnTouchListener(safe("卡帧按下", function (v, e) {
+  var a = e.getAction();
+  if (a == ACTION_DOWN) w.freeze.setBackground(bgFreezeDown);
+  else if (a == ACTION_UP || a == ACTION_CANCEL) w.freeze.setBackground(bgFreeze);
+  return false;   // 不消费事件，click/long_click 照常触发
+}));
+
+// 检查无障碍；没开就跳转到设置页（2 秒内只跳一次）
+function ensureAccessibility() {
+  var ok = false;
+  try { ok = !!auto.service; } catch (e) { ok = false; }
+  if (ok) return true;
+  var now = new Date().getTime();
+  if (now - lastJump > 2000) {
+    lastJump = now;
+    toast("请在无障碍设置里找到本应用并打开，然后回到游戏");
+    try {
+      app.startActivity({ action: "android.settings.ACCESSIBILITY_SETTINGS" });
+    } catch (e) {
+      console.error("无法打开无障碍设置: " + e);
+      toast("请手动到「设置 > 无障碍」里开启本应用");
+    }
+  }
+  return false;
+}
+
+w.freeze.click(safe("卡帧点击", function () {
+  if (!ensureAccessibility()) return;
+  if (recovering || locked || busy || lockTapBusy) return;
+  busy = true;
+  try {
+    sem.release();
+  } catch (e) {
+    busy = false;
+    throw e;
+  }
+}));
+
+// 长按「卡帧」：清零计数
+w.freeze.on("long_click", safe("长按卡帧", function (e) {
+  if (e) e.consumed = true;
+  count = 0;
+  ui.run(function () { w.freeze.setText(iconsOk ? "" : "卡帧"); });
+}));
+
+// ============================================================
+// 参数对话框：整串必须符合格式和范围，否则不保存
+// ============================================================
+var openTuneDialog = safe("调", function () {
+  var view = ui.inflate(
+    "<vertical padding='16'>" +
+    "<text text='HOLD_MS（每次失焦保持的毫秒数，范围 " + HOLD_MIN + "~" + HOLD_MAX + "）' textSize='14sp' textColor='#333333'/>" +
+    "<input id='holdInput' inputType='numberSigned' marginTop='4'/>" +
+    "<text text='OVERLAP_MS（点击与失焦的先后，范围 " + OVERLAP_MIN + "~" + OVERLAP_MAX + "；0=同时，-1=点击完成后再失焦，大于0=点击开始后再等这么多毫秒）' textSize='14sp' marginTop='12' textColor='#333333'/>" +
+    "<input id='overlapInput' inputType='numberSigned' marginTop='4'/>" +
+    "<text text='TAP_X（点击横坐标：屏幕宽度比例，0~1，0为最左，1为最右）' textSize='14sp' marginTop='12' textColor='#333333'/>" +
+    "<input id='tapXInput' inputType='numberDecimal' marginTop='4'/>" +
+    "<text text='TOP_MARGIN（点击纵坐标：距屏幕顶部像素，0为顶部）' textSize='14sp' marginTop='12' textColor='#333333'/>" +
+    "<input id='topMarginInput' inputType='number' marginTop='4'/>" +
+    "</vertical>", null, false);
+
+  view.holdInput.setText("" + HOLD_MS);
+  view.overlapInput.setText("" + OVERLAP_MS);
+  view.tapXInput.setText("" + TAP_X);
+  view.topMarginInput.setText("" + TOP_MARGIN);
+
+  dialogs.build({
+    title: "调整卡帧参数",
+    customView: view,
+    positive: "保存",
+    negative: "取消"
+  }).on("positive", function () {
+    var hRaw = String(view.holdInput.getText()).trim();
+    var oRaw = String(view.overlapInput.getText()).trim();
+    var xRaw = String(view.tapXInput.getText()).trim();
+    var yRaw = String(view.topMarginInput.getText()).trim();
+
+    var h = parseInt(hRaw, 10);
+    var o = parseInt(oRaw, 10);
+    var x = parseFloat(xRaw);
+    var y = parseInt(yRaw, 10);
+    var maxH = getLandscapeSize().H;
+
+    var intRe = /^-?\d+$/;
+    var xRe = /^(\d+(\.\d+)?|\.\d+)$/;   // 允许 "0.5" 和 ".5" 两种写法
+    var hOk = intRe.test(hRaw) && h >= HOLD_MIN && h <= HOLD_MAX;
+    var oOk = intRe.test(oRaw) && o >= OVERLAP_MIN && o <= OVERLAP_MAX;
+    var xOk = xRe.test(xRaw) && x >= 0 && x <= 1;
+    var yOk = /^\d+$/.test(yRaw) && y >= 0 && y < maxH;
+
+    if (hOk && oOk && xOk && yOk) {
+      HOLD_MS = h;
+      OVERLAP_MS = o;
+      TAP_X = x;
+      TOP_MARGIN = y;
+
+      try {
+        if (store) {
+          store.put("HOLD_MS", HOLD_MS);
+          store.put("OVERLAP_MS", OVERLAP_MS);
+          store.put("TAP_X", TAP_X);
+          store.put("TOP_MARGIN", TOP_MARGIN);
+        }
+      } catch (e) {}
+
+      // 保存坐标后，立即重新计算实际点击点
+      refreshTapPoint();
+
+      toast("已保存：HOLD " + h + "ms，OVERLAP " + o +
+        "ms，X " + x + "，Y " + y + "px");
+    } else {
+      toast("参数无效：HOLD " + HOLD_MIN + "~" + HOLD_MAX +
+        "，OVERLAP " + OVERLAP_MIN + "~" + OVERLAP_MAX +
+        "，X 0~1，Y 需在屏幕范围内");
+    }
+  }).show();
+});
+
+// ============================================================
+// 卡画面：点一下锁定（关暂停页并持续保持失焦），再点一下解锁
+// ============================================================
+w.lock.click(safe("卡画面", function () {
+  // 已锁定时始终允许解锁，避免启动点击异常后无法恢复
+  if (locked) {
+    locked = false;
+    lockRunGen++;
+    try { if (lockWorker) lockWorker.interrupt(); } catch (e) {}
+    lockWorker = null;
+    setLockLabel("卡画面");
+    focusOff();
+    return;
+  }
+
+  // 无障碍没开时同样引导去设置（与「卡帧」一致）
+  if (!ensureAccessibility()) return;
+
+  // 卡帧执行中或卡画面的启动点击尚未结束时，不再发起另一路点击
+  if (recovering || busy || lockTapBusy) return;
+  var tapId = ++lockTapGen;
+  var myLockGen = ++lockRunGen;
+  lockTapBusy = true;
+  lockTapStart = java.lang.System.nanoTime();
+  locked = true;
+  lockCount++;
+  setLockLabel("解锁");
+
+  try {
+    lockWorker = threads.start(function () {
+      try {
+        // 先确认启动点击成功，之后才进入持续锁定循环
+        if (!tapBlank() || exiting || !locked || myLockGen !== lockRunGen || tapId !== lockTapGen) {
+          if (myLockGen === lockRunGen && locked) {
+            locked = false;
+            lockRunGen++;
+            setLockLabel("卡画面");
+            focusOff();
+          }
+          return;
+        }
+
+        // 启动点击已完成；后续持续锁定不再属于启动点击超时监控范围
+        if (tapId === lockTapGen) {
+          lockTapBusy = false;
+          lockTapStart = 0;
+        }
+
+        // 锁定循环：周期性抢占焦点，让游戏一直保持失焦
+        while (!exiting && locked && myLockGen === lockRunGen) {
+          focusOnIfLocked(myLockGen);
+          if (exiting || !locked || myLockGen !== lockRunGen) break;
+          java.lang.Thread.sleep(300);
+        }
+      } catch (e) {
+        if (!exiting && myLockGen === lockRunGen) {
+          console.error("卡画面线程: " + e);
+          locked = false;
+          lockRunGen++;
+          lockWorker = null;
+          setLockLabel("卡画面");
+          focusOff();
+        }
+      } finally {
+        if (myLockGen === lockRunGen && !locked) lockWorker = null;
+        if (tapId === lockTapGen) {
+          lockTapBusy = false;
+          lockTapStart = 0;
+        }
+      }
+    });
+  } catch (e) {
+    console.error("卡画面启动线程失败: " + e);
+    if (myLockGen === lockRunGen) {
+      locked = false;
+      lockRunGen++;
+      setLockLabel("卡画面");
+      focusOff();
+    }
+    lockTapBusy = false;
+    lockTapStart = 0;
+  }
+}));
+
+// 长按「卡画面」：清零计数
+w.lock.on("long_click", safe("长按卡画面", function (e) {
+  if (e) e.consumed = true;
+  lockCount = 0;
+  setLockLabel(locked ? "解锁" : "卡画面");
+}));
+
+// ============================================================
+// 退出清理
+// ============================================================
+function cleanup() {
+  if (exiting) return;
+  stopping = true;      // 无论是退出键还是音量+停止，都先让回调失效
+  exiting = true;
+  busy = false;
+  lockTapBusy = false;
+  lockTapStart = 0;
+  locked = false;
+  lockRunGen++;
+  try { if (lockWorker) lockWorker.interrupt(); } catch (e) {}
+  lockWorker = null;
+  tapJobActive = false;
+  gen++;
+  tapGen++;
+
+  drainCycleSignals();
+
+  // 释放唤醒许可，让等待中的线程有机会检查 exiting 并退出
+  try { sem.release(); } catch (e) {}
+  try { tapSem.release(); } catch (e) {}
+  try { if (worker) worker.interrupt(); } catch (e) {}
+  try { if (tapWorker) tapWorker.interrupt(); } catch (e) {}
+  cancelPressTimer();
+  closeMenuNow();
+  try { w.disableFocus(); } catch (e) {}
+}
+events.on("exit", cleanup);
+
+// ============================================================
+// 弹出菜单：长按「≡」，「调」「退出」从面板下方（空间不够时从上方）弹出
+// ============================================================
+var menuWin = null;
+var menuClosing = false;
+var menuAutoTimer = null;
+var menuCloseTimer = null;
+var menuPressTimer = null;    // 「≡」长按计时
+var menuOpenedByPress = false; // 本次按压是否已经弹出过菜单
+
+function clearMenuTimer() {
+  if (menuAutoTimer) {
+    clearTimeout(menuAutoTimer);
+    menuAutoTimer = null;
+  }
+  if (menuCloseTimer) {
+    clearTimeout(menuCloseTimer);
+    menuCloseTimer = null;
+  }
+}
+
+function cancelPressTimer() {
+  if (menuPressTimer) {
+    clearTimeout(menuPressTimer);
+    menuPressTimer = null;
+  }
+}
+
+// 单个按钮弹出：从略偏的位置缩放浮现，末尾带一点回弹
+function popItem(v, baseX, baseY, fromDy, delay) {
+  v.setTranslationX(baseX);
+  v.setTranslationY(baseY + fromDy);
+  v.setScaleX(0.3);
+  v.setScaleY(0.3);
+  v.setAlpha(0);
+  v.animate().translationY(baseY).scaleX(1).scaleY(1).alpha(1)
+    .setStartDelay(delay).setDuration(320)
+    .setInterpolator(new android.view.animation.OvershootInterpolator(2.2)).start();
+}
+
+// 单个按钮收起：缩小并淡出
+function shrinkItem(v, delay) {
+  v.animate().scaleX(0.3).scaleY(0.3).alpha(0)
+    .setStartDelay(delay).setDuration(160)
+    .setInterpolator(new android.view.animation.AccelerateInterpolator()).start();
+}
+
+function openMenu() {
+  if (menuWin || menuClosing || exiting) return;
+  ui.run(function () {
+    var win = null;
+    try {
+      if (menuWin || exiting) return;
+      var itemDp = 46, gapDp = 8, padDp = 6;
+      var menuWdp = padDp * 2 + itemDp * 2 + gapDp;
+      var menuHdp = padDp * 2 + itemDp;
+      var s = getLandscapeSize();
+      var px = w.getX(), py = w.getY(), ph = w.getHeight();
+      var below = (py + ph + dp(menuHdp + 4) < s.H);   // 下方放得下就放下方，否则放上方
+      var my = below ? py + ph + dp(2) : py - dp(menuHdp) - dp(2);
+      var mx = Math.max(0, Math.min(px, s.W - dp(menuWdp)));
+
+      win = floaty.window(
+        "<frame w='" + menuWdp + "dp' h='" + menuHdp + "dp'>" +
+        "<text id='mTune' text='" + (iconsOk ? "" : "调") + "' w='" + itemDp + "dp' h='" + itemDp + "dp' gravity='center' textColor='#FFFFFF' textSize='17sp' textStyle='bold'/>" +
+        "<text id='mQuit' text='" + (iconsOk ? "" : "退出") + "' w='" + itemDp + "dp' h='" + itemDp + "dp' gravity='center' textColor='#FFFFFF' textSize='13sp' textStyle='bold'/>" +
+        "</frame>");
+      win.setPosition(mx, my);
+      win.mTune.setBackground(bubbleTune);
+      win.mQuit.setBackground(bubbleQuit);
+      win.mTune.click(safe("菜单·调", function () {
+        closeMenu();
+        openTuneDialog();
+      }));
+      win.mQuit.click(safe("菜单·退出", function () {
+        quitAll();
+      }));
+
+      var baseY = dp(padDp);
+      var fromDy = below ? -dp(14) : dp(14);
+      var baseX1 = dp(padDp);
+      var baseX2 = dp(padDp + itemDp + gapDp);
+      try {
+        popItem(win.mTune, baseX1, baseY, fromDy, 0);
+        popItem(win.mQuit, baseX2, baseY, fromDy, 70);
+      } catch (e) {
+        // 动画失败时直接显示在最终位置
+        console.error("菜单动画: " + e);
+        win.mTune.setTranslationX(baseX1);
+        win.mTune.setTranslationY(baseY);
+        win.mQuit.setTranslationX(baseX2);
+        win.mQuit.setTranslationY(baseY);
+      }
+      menuWin = win;
+      clearMenuTimer();
+      menuAutoTimer = setTimeout(closeMenu, MENU_AUTO_CLOSE_MS);
+    } catch (e) {
+      console.error("打开菜单失败: " + e);
+      try { if (win) win.close(); } catch (e2) {}
+      menuWin = null;
+    }
+  });
+}
+
+// 带动画收起，动画结束后关掉菜单窗口
+function closeMenu() {
+  if (!menuWin || menuClosing) return;
+  menuClosing = true;
+  clearMenuTimer();
+  var win = menuWin;
+  ui.run(function () {
+    try {
+      shrinkItem(win.mQuit, 0);
+      shrinkItem(win.mTune, 50);
+    } catch (e) {}
+  });
+  menuCloseTimer = setTimeout(function () {
+    menuCloseTimer = null;
+    ui.run(function () {
+      try { win.close(); } catch (e) {}
+    });
+    if (menuWin === win) menuWin = null;
+    menuClosing = false;
+  }, 260);
+}
+
+// 立即关闭，不播放动画（退出时用）
+function closeMenuNow() {
+  clearMenuTimer();
+  if (menuWin) {
+    try { menuWin.close(); } catch (e) {}
+    menuWin = null;
+  }
+  menuClosing = false;
+}
+
+// 彻底退出：关菜单、清理、关悬浮窗、提示、结束脚本
+function quitAll() {
+  if (stopping || exiting) return;   // 连点/重复调用直接返回
+  closeMenuNow();
+  cleanup();                         // exiting=true、线程失效、清定时器
+  try { w.close(); } catch (e) {}    // 面板消失 = 用户可见的第一证据
+  toast("已停止运行脚本");
+  setTimeout(function () {
+    exit();                          // 收尾；即便这步没跑，上面已事实停止
+  }, 250);
+}
+
+// ============================================================
+// 拖动面板；轻点「≡」调透明度；长按「≡」弹出菜单
+// ============================================================
+var sx, sy, wx, wy, t0, moved;
+
+w.drag.setOnTouchListener(safe("拖动", function (v, e) {
+  var a = e.getAction();
+  if (a == ACTION_DOWN) {
+    sx = e.getRawX();
+    sy = e.getRawY();
+    wx = w.getX();
+    wy = w.getY();
+    t0 = new Date().getTime();
+    moved = false;
+    menuOpenedByPress = false;
+    cancelPressTimer();
+    menuPressTimer = setTimeout(function () {
+      menuPressTimer = null;
+      if (!moved && !exiting) {
+        menuOpenedByPress = true;
+        if (menuWin) closeMenu(); else openMenu();   // 长按：开 / 关菜单
+      }
+    }, LONG_PRESS_MS);
+  } else if (a == ACTION_MOVE) {
+    if (menuOpenedByPress) return true;   // 菜单弹出后，本次按压不再拖动面板
+    if (Math.abs(e.getRawX() - sx) > 10 || Math.abs(e.getRawY() - sy) > 10) {
+      moved = true;
+      cancelPressTimer();
+      if (menuWin) closeMenu();           // 开始拖动，收起菜单
+    }
+    try {
+      w.setPosition(wx + (e.getRawX() - sx), wy + (e.getRawY() - sy));
+    } catch (err) {}
+  } else if (a == ACTION_UP) {
+    cancelPressTimer();
+    if (menuOpenedByPress) return true;   // 长按弹菜单的这次抬起，不算轻点
+    refreshTapPoint();
+    var dt = new Date().getTime() - t0;
+    if (!moved && dt <= TAP_MS) {
+      cycleAlpha();
+      if (menuWin) closeMenu();
+    }
+  } else if (a == ACTION_CANCEL) {
+    cancelPressTimer();
+  }
+  return true;
+}));
+
+// ============================================================
+// 启动提示与监视器
+// ============================================================
+if (!auto.service) {
+  toast("提示：无障碍服务未开启，点「卡帧」会自动跳转到设置");
+}
+toast("卡帧面板已显示");
+if (DEBUG) {
+  console.show();
+  console.log("DEBUG 已开启，每 50 次卡帧输出一行统计");
+}
+
+// 监视器：每秒检查一次
+//  - 一轮卡帧超过 WATCHDOG_MS（例如点击一直不返回）：使旧线程失效并重启
+//  - 卡画面的启动点击卡住：复位互斥标志并解除锁定，避免「卡帧」「卡画面」都点不动
+function watchdogTick() {
+  if (exiting) return;
+  var now = java.lang.System.nanoTime();
+
+  if (cycleStart > 0 && now - cycleStart > WATCHDOG_MS * 1e6) {
+    console.error("卡帧循环超过 " + WATCHDOG_MS + "ms，正在使旧线程失效并重启");
+
+    // 恢复期间封锁新的卡帧请求
+    recovering = true;
+
+    // 先让旧线程全部失效（代际 +1 后，旧线程各循环条件不再成立）
+    gen++;
+    tapGen++;
+    cycleStart = 0;
+    busy = false;
+    tapJobActive = false;
+
+    // 中断旧线程
+    try { if (worker) worker.interrupt(); } catch (e) {}
+    try { if (tapWorker) tapWorker.interrupt(); } catch (e) {}
+
+    // 清除旧线程引用，准备重建
+    worker = null;
+    tapWorker = null;
+
+    // 清理旧线程遗留的信号
+    drainCycleSignals();
+
+    // 恢复焦点状态
+    focusOff();
+
+    // 重建工作线程；两个新线程均已提交启动后，开放卡帧入口
+    if (!exiting) {
+      try {
+        startTapWorker();
+        startWorker();
+        recovering = false;
+      } catch (e) {
+        console.error("线程恢复失败，卡帧入口保持封锁: " + e);
+      }
+    }
+  }
+
+  if (lockTapBusy && lockTapStart > 0 && now - lockTapStart > WATCHDOG_MS * 1e6) {
+    console.error("卡画面启动点击超过 " + WATCHDOG_MS + "ms，已复位");
+    lockTapGen++;
+    lockTapBusy = false;
+    lockTapStart = 0;
+    if (locked) {
+      locked = false;
+      lockRunGen++;
+      try { if (lockWorker) lockWorker.interrupt(); } catch (e) {}
+      lockWorker = null;
+      setLockLabel("卡画面");
+      focusOff();
+    }
+  }
+}
+setInterval(safe("监视器", watchdogTick), 1000);
